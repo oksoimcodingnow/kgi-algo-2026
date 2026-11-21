@@ -1,0 +1,13 @@
+# KGI's engine, docs and market data stay local. Re-extract them from the zip.
+tradesim/*
+!tradesim/strategy/
+tradesim/strategy/Example_strategy.py
+tradesim/strategy/Example_historical_strategy.py
+tradesim/strategy/Strategies_template.py
+*.zip
+sources/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
