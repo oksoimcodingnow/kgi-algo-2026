@@ -1,6 +1,7 @@
 # KGI Algo Trading 2026: where it stands
 
-Read this first in a fresh session. Full rules: `RULES.md`. Message for KGI: `ASK_KGI.md`.
+Plain-language summary and next steps: `TEAM_UPDATE.md` (read that first). This file holds the detail.
+Full rules: `RULES.md`. Message for KGI: `ASK_KGI.md`.
 Last updated: 21 Nov 2026.
 
 ## Status
