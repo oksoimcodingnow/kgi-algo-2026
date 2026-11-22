@@ -1,0 +1,413 @@
+[
+  {
+    "date": "2026-09-10",
+    "profile_date": "2026-09-09",
+    "levels": {
+      "ADVANC": {
+        "val": 354.0,
+        "poc": 355.0,
+        "vah": 356.0
+      },
+      "AOT": {
+        "val": 62.25,
+        "poc": 62.5,
+        "vah": 62.75
+      },
+      "AWC": {
+        "val": 3.06,
+        "poc": 3.1,
+        "vah": 3.12
+      },
+      "BANPU": {
+        "val": 15.3,
+        "poc": 15.3,
+        "vah": 15.4
+      },
+      "BBL": {
+        "val": 191.0,
+        "poc": 191.5,
+        "vah": 192.0
+      }
+    },
+    "signals": [
+      {
+        "symbol": "AWC",
+        "side": "Buy",
+        "closed_bar": "2026-09-10 10:00:00",
+        "decision_minute": "2026-09-10 10:01:00",
+        "signal_close": 3.14,
+        "status": "Market order for AWC (Vol: 100, Price: 3.14, Side: Buy) submitted successfully."
+      },
+      {
+        "symbol": "ADVANC",
+        "side": "Buy",
+        "closed_bar": "2026-09-10 15:50:00",
+        "decision_minute": "2026-09-10 15:51:00",
+        "signal_close": 357.0,
+        "status": "Market order for ADVANC (Vol: 100, Price: 356.0, Side: Buy) submitted successfully."
+      }
+    ],
+    "summary": {
+      "Owner": "mtrader_tpo_589ce1cd8f",
+      "Number of Stocks": "2",
+      "Total Cost": "36076.5",
+      "Unrealized P&L": "-268.5",
+      "Unrealized %": "-0.7",
+      "Realized P&L": "0.0",
+      "cashbalance start": "10000000.0",
+      "Cash Balance": "9963923.5",
+      "Net Asset Value": "9999731.5",
+      "Max NAV": "10000000.0",
+      "Min NAV": "9999731.5",
+      "Portfolio Maximum Drawdown (%)": "0.0",
+      "Relative Drawdown": "2.6850327840074897e-05",
+      "Calmar Ratio": "-1.0",
+      "Previous Day Max DD (%)": "0.0",
+      "Buy Order Count": "2",
+      "Sell Order Count": "0",
+      "Total Round-Trip": "0",
+      "Profitable Round-Trip": "0",
+      "Win Rate": "0",
+      "Expected Payoff": "0.0",
+      "Average Portfolio Exposure": "0.0036",
+      "Portfolio Total Return": "-0.0026850328",
+      "Benchmark Return": "0.0",
+      "Benchmark Maximum Drawdown": "0.0",
+      "Excess Return": "-0.0027",
+      "Saved At": "2026-11-21 18:14:58",
+      "Daily Ticks Time": "2026-09-10 00:00:00"
+    }
+  },
+  {
+    "date": "2026-09-11",
+    "profile_date": "2026-09-10",
+    "levels": {
+      "ADVANC": {
+        "val": 354.0,
+        "poc": 355.0,
+        "vah": 356.0
+      },
+      "AOT": {
+        "val": 62.0,
+        "poc": 62.25,
+        "vah": 62.25
+      },
+      "AWC": {
+        "val": 3.1,
+        "poc": 3.1,
+        "vah": 3.12
+      },
+      "BANPU": {
+        "val": 15.3,
+        "poc": 15.3,
+        "vah": 15.4
+      },
+      "BBL": {
+        "val": 189.5,
+        "poc": 190.0,
+        "vah": 191.0
+      }
+    },
+    "signals": [
+      {
+        "symbol": "AWC",
+        "side": "Sell",
+        "closed_bar": "2026-09-11 10:00:00",
+        "decision_minute": "2026-09-11 10:01:00",
+        "signal_close": 3.06,
+        "status": "Market order for AWC (Vol: 100, Price: 3.06, Side: Sell) submitted successfully."
+      }
+    ],
+    "summary": {
+      "Owner": "mtrader_tpo_589ce1cd8f",
+      "Number of Stocks": "1",
+      "Total Cost": "35759.97",
+      "Unrealized P&L": "-359.97",
+      "Unrealized %": "-1.0",
+      "Realized P&L": "-13.04",
+      "cashbalance start": "9963923.5",
+      "Cash Balance": "9964226.99",
+      "Net Asset Value": "9999626.99",
+      "Max NAV": "10000000.0",
+      "Min NAV": "9999626.99",
+      "Portfolio Maximum Drawdown (%)": "0.0",
+      "Relative Drawdown": "3.730139680001885e-05",
+      "Calmar Ratio": "-1.0",
+      "Previous Day Max DD (%)": "0.0",
+      "Buy Order Count": "2",
+      "Sell Order Count": "1",
+      "Total Round-Trip": "1",
+      "Profitable Round-Trip": "0",
+      "Win Rate": "0.0",
+      "Expected Payoff": "-13.04",
+      "Average Portfolio Exposure": "0.0036",
+      "Portfolio Total Return": "-0.0037301397",
+      "Benchmark Return": "-0.6665",
+      "Benchmark Maximum Drawdown": "0.6665",
+      "Excess Return": "0.6628",
+      "Saved At": "2026-11-21 18:14:59",
+      "Daily Ticks Time": "2026-09-11 00:00:00"
+    }
+  },
+  {
+    "date": "2026-09-14",
+    "profile_date": "2026-09-11",
+    "levels": {
+      "ADVANC": {
+        "val": 354.0,
+        "poc": 354.0,
+        "vah": 355.0
+      },
+      "AOT": {
+        "val": 61.5,
+        "poc": 61.5,
+        "vah": 61.75
+      },
+      "AWC": {
+        "val": 3.04,
+        "poc": 3.04,
+        "vah": 3.06
+      },
+      "BANPU": {
+        "val": 14.7,
+        "poc": 14.8,
+        "vah": 14.8
+      },
+      "BBL": {
+        "val": 187.0,
+        "poc": 188.0,
+        "vah": 188.5
+      }
+    },
+    "signals": [
+      {
+        "symbol": "ADVANC",
+        "side": "Sell",
+        "closed_bar": "2026-09-14 10:00:00",
+        "decision_minute": "2026-09-14 10:01:00",
+        "signal_close": 352.0,
+        "status": "Market order for ADVANC (Vol: 100, Price: 353.0, Side: Sell) submitted successfully."
+      },
+      {
+        "symbol": "BBL",
+        "side": "Buy",
+        "closed_bar": "2026-09-14 10:00:00",
+        "decision_minute": "2026-09-14 10:01:00",
+        "signal_close": 189.0,
+        "status": "Market order for BBL (Vol: 100, Price: 189.0, Side: Buy) submitted successfully."
+      }
+    ],
+    "summary": {
+      "Owner": "mtrader_tpo_589ce1cd8f",
+      "Number of Stocks": "1",
+      "Total Cost": "18981.83",
+      "Unrealized P&L": "218.17",
+      "Unrealized %": "1.1",
+      "Realized P&L": "-632.15",
+      "cashbalance start": "9964226.99",
+      "Cash Balance": "9980386.02",
+      "Net Asset Value": "9999586.02",
+      "Max NAV": "10000000.0",
+      "Min NAV": "9999586.02",
+      "Portfolio Maximum Drawdown (%)": "0.0",
+      "Relative Drawdown": "4.139805529993028e-05",
+      "Calmar Ratio": "-1.0",
+      "Previous Day Max DD (%)": "0.0",
+      "Buy Order Count": "3",
+      "Sell Order Count": "2",
+      "Total Round-Trip": "2",
+      "Profitable Round-Trip": "0",
+      "Win Rate": "0.0",
+      "Expected Payoff": "-316.07",
+      "Average Portfolio Exposure": "0.003",
+      "Portfolio Total Return": "-0.0041398055",
+      "Benchmark Return": "-1.0566",
+      "Benchmark Maximum Drawdown": "1.0566",
+      "Excess Return": "1.0524",
+      "Saved At": "2026-11-21 18:14:59",
+      "Daily Ticks Time": "2026-09-14 00:00:00"
+    }
+  },
+  {
+    "date": "2026-09-15",
+    "profile_date": "2026-09-14",
+    "levels": {
+      "ADVANC": {
+        "val": 354.0,
+        "poc": 355.0,
+        "vah": 356.0
+      },
+      "AOT": {
+        "val": 60.75,
+        "poc": 61.0,
+        "vah": 61.25
+      },
+      "AWC": {
+        "val": 2.98,
+        "poc": 3.0,
+        "vah": 3.0
+      },
+      "BANPU": {
+        "val": 14.5,
+        "poc": 14.6,
+        "vah": 14.6
+      },
+      "BBL": {
+        "val": 190.0,
+        "poc": 191.0,
+        "vah": 191.5
+      }
+    },
+    "signals": [
+      {
+        "symbol": "BANPU",
+        "side": "Buy",
+        "closed_bar": "2026-09-15 10:07:00",
+        "decision_minute": "2026-09-15 10:08:00",
+        "signal_close": 14.7,
+        "status": "Market order for BANPU (Vol: 100, Price: 14.6, Side: Buy) submitted successfully."
+      },
+      {
+        "symbol": "AWC",
+        "side": "Buy",
+        "closed_bar": "2026-09-15 10:08:00",
+        "decision_minute": "2026-09-15 10:09:00",
+        "signal_close": 3.02,
+        "status": "Market order for AWC (Vol: 100, Price: 3.02, Side: Buy) submitted successfully."
+      },
+      {
+        "symbol": "AOT",
+        "side": "Buy",
+        "closed_bar": "2026-09-15 10:03:00",
+        "decision_minute": "2026-09-15 10:04:00",
+        "signal_close": 61.5,
+        "status": "Market order for AOT (Vol: 100, Price: 61.5, Side: Buy) submitted successfully."
+      },
+      {
+        "symbol": "ADVANC",
+        "side": "Buy",
+        "closed_bar": "2026-09-15 10:01:00",
+        "decision_minute": "2026-09-15 10:02:00",
+        "signal_close": 357.0,
+        "status": "Market order for ADVANC (Vol: 100, Price: 356.0, Side: Buy) submitted successfully."
+      },
+      {
+        "symbol": "ADVANC",
+        "side": "Sell",
+        "closed_bar": "2026-09-15 15:01:00",
+        "decision_minute": "2026-09-15 15:02:00",
+        "signal_close": 353.0,
+        "status": "Market order for ADVANC (Vol: 100, Price: 353.0, Side: Sell) submitted successfully."
+      }
+    ],
+    "summary": {
+      "Owner": "mtrader_tpo_589ce1cd8f",
+      "Number of Stocks": "4",
+      "Total Cost": "26944.19",
+      "Unrealized P&L": "221.81",
+      "Unrealized %": "0.8",
+      "Realized P&L": "-1251.25",
+      "cashbalance start": "9980386.02",
+      "Cash Balance": "9971804.56",
+      "Net Asset Value": "9998970.56",
+      "Max NAV": "10000000.0",
+      "Min NAV": "9998970.56",
+      "Portfolio Maximum Drawdown (%)": "0.01",
+      "Relative Drawdown": "0.0001029438988097012",
+      "Calmar Ratio": "-1.0",
+      "Previous Day Max DD (%)": "0.01",
+      "Buy Order Count": "7",
+      "Sell Order Count": "3",
+      "Total Round-Trip": "3",
+      "Profitable Round-Trip": "0",
+      "Win Rate": "0.0",
+      "Expected Payoff": "-417.08",
+      "Average Portfolio Exposure": "0.0029",
+      "Portfolio Total Return": "-0.0102943899",
+      "Benchmark Return": "-1.1407",
+      "Benchmark Maximum Drawdown": "1.1407",
+      "Excess Return": "1.1304",
+      "Saved At": "2026-11-21 18:14:59",
+      "Daily Ticks Time": "2026-09-15 00:00:00"
+    }
+  },
+  {
+    "date": "2026-09-16",
+    "profile_date": "2026-09-15",
+    "levels": {
+      "ADVANC": {
+        "val": 354.0,
+        "poc": 354.0,
+        "vah": 355.0
+      },
+      "AOT": {
+        "val": 61.25,
+        "poc": 61.5,
+        "vah": 61.75
+      },
+      "AWC": {
+        "val": 3.06,
+        "poc": 3.08,
+        "vah": 3.1
+      },
+      "BANPU": {
+        "val": 14.6,
+        "poc": 14.7,
+        "vah": 14.7
+      },
+      "BBL": {
+        "val": 191.0,
+        "poc": 191.5,
+        "vah": 192.0
+      }
+    },
+    "signals": [
+      {
+        "symbol": "AWC",
+        "side": "Sell",
+        "closed_bar": "2026-09-16 10:13:00",
+        "decision_minute": "2026-09-16 10:14:00",
+        "signal_close": 3.04,
+        "status": "Market order for AWC (Vol: 100, Price: 3.04, Side: Sell) submitted successfully."
+      },
+      {
+        "symbol": "AOT",
+        "side": "Sell",
+        "closed_bar": "2026-09-16 10:17:00",
+        "decision_minute": "2026-09-16 10:18:00",
+        "signal_close": 61.0,
+        "status": "Market order for AOT (Vol: 100, Price: 61.0, Side: Sell) submitted successfully."
+      }
+    ],
+    "summary": {
+      "Owner": "mtrader_tpo_589ce1cd8f",
+      "Number of Stocks": "2",
+      "Total Cost": "20454.3",
+      "Unrealized P&L": "215.7",
+      "Unrealized %": "1.1",
+      "Realized P&L": "-1374.85",
+      "cashbalance start": "9971804.56",
+      "Cash Balance": "9978170.85",
+      "Net Asset Value": "9998840.85",
+      "Max NAV": "10000000.0",
+      "Min NAV": "9998840.85",
+      "Portfolio Maximum Drawdown (%)": "0.01",
+      "Relative Drawdown": "0.00011591517103966326",
+      "Calmar Ratio": "-1.0",
+      "Previous Day Max DD (%)": "0.01",
+      "Buy Order Count": "7",
+      "Sell Order Count": "5",
+      "Total Round-Trip": "5",
+      "Profitable Round-Trip": "0",
+      "Win Rate": "0.0",
+      "Expected Payoff": "-274.97",
+      "Average Portfolio Exposure": "0.0028",
+      "Portfolio Total Return": "-0.0115915171",
+      "Benchmark Return": "-2.2592",
+      "Benchmark Maximum Drawdown": "2.2592",
+      "Excess Return": "2.2476",
+      "Saved At": "2026-11-21 18:15:00",
+      "Daily Ticks Time": "2026-09-16 00:00:00"
+    }
+  }
+]

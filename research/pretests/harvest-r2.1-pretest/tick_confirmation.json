@@ -1,0 +1,2439 @@
+{
+  "verdict": "STOP",
+  "team": "harvest_r21_74d0a7be5e",
+  "gates": {
+    "drawdown": true,
+    "round_trips": true,
+    "exposure": false,
+    "payoff": true,
+    "win_rate": true,
+    "reconciliation": true,
+    "sleeve_only_sells": true,
+    "rebuy_share_counts": false
+  },
+  "summary": {
+    "Owner": "harvest_r21_74d0a7be5e",
+    "Number of Stocks": 61,
+    "Total Cost": 3829754.82,
+    "Unrealized P&L": -206448.82,
+    "Unrealized %": -5.39,
+    "Realized P&L": 8120.92,
+    "Cash Balance": 6178366.11,
+    "Net Asset Value": 9801672.11,
+    "Max NAV": 10000000.0,
+    "Min NAV": 9801672.11,
+    "Max Drawdown (%)": 1.98,
+    "Relative Drawdown": 0.01983278948693089,
+    "Calmar Ratio": -1.0,
+    "Previous Day Max DD (%)": 1.98,
+    "Buy Order Count": 74,
+    "Sell Order Count": 15,
+    "Round-Trip Count": 13,
+    "Profitable Round-Trips": 13,
+    "Win Rate": 100.0,
+    "Expected Payoff": 624.69,
+    "Avg Gain": 624.69,
+    "Avg Loss": 0.0,
+    "Average Exposure": 0.3777,
+    "Return rate": -1.983278948693089,
+    "Benchmark Return": -4.099495872804818,
+    "Benchmark Max DD": 4.099495872804818,
+    "Excess Return": 2.116216924111729
+  },
+  "sleeve": [
+    "ADVANC",
+    "BBL",
+    "BH",
+    "DELTA",
+    "PTTEP",
+    "SCB",
+    "TCAP",
+    "TOP"
+  ],
+  "days": [
+    {
+      "date": "2026-09-09",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 60,
+        "Total Cost": 3889830.57,
+        "Unrealized P&L": -23820.57,
+        "Unrealized %": -0.61,
+        "Realized P&L": 52.53,
+        "Cash Balance": 6110221.96,
+        "Net Asset Value": 9976231.96,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9976231.96,
+        "Max Drawdown (%)": 0.24,
+        "Relative Drawdown": 0.0023768036091810093,
+        "Calmar Ratio": -1.0,
+        "Previous Day Max DD (%)": 0.24,
+        "Buy Order Count": 61,
+        "Sell Order Count": 1,
+        "Round-Trip Count": 1,
+        "Profitable Round-Trips": 1,
+        "Win Rate": 100.0,
+        "Expected Payoff": 52.53,
+        "Avg Gain": 52.53,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3875,
+        "Return rate": -0.23768036091810094,
+        "Benchmark Return": 0.0,
+        "Benchmark Max DD": 0.0,
+        "Excess Return": -0.23768036091810094
+      },
+      "pending_rebuy": {
+        "TOP": 100
+      },
+      "unfilled_entry": {
+        "BANPU": 7000,
+        "BJC": 9700,
+        "CRC": 5500,
+        "GPSC": 1500,
+        "GULF": 2600,
+        "IVL": 6400,
+        "PTT": 0,
+        "PTTEP": 0,
+        "RATCH": 3500,
+        "TOP": 2500,
+        "TRUE": 13100,
+        "WHA": 0,
+        "BH": 700,
+        "KKP": 400,
+        "BCP": 0,
+        "HMPRO": 27400,
+        "OSP": 0,
+        "TU": 8200,
+        "CPF": 4300,
+        "MINT": 6700,
+        "MTC": 1100,
+        "TTB": 54300,
+        "CPALL": 2700,
+        "TFG": 0,
+        "BDMS": 1600,
+        "TIDLOR": 8200,
+        "BEM": 24300,
+        "EGCO": 0,
+        "OR": 13600,
+        "THAI": 19600,
+        "KTC": 0,
+        "SCC": 500,
+        "TISCO": 400,
+        "CCET": 0,
+        "CPN": 2400,
+        "TCAP": 0,
+        "ADVANC": 0,
+        "KBANK": 400,
+        "AWC": 54900,
+        "AOT": 400,
+        "COM7": 5700,
+        "BBL": 800,
+        "SCGP": 0,
+        "SCB": 0,
+        "PTTGC": 0,
+        "DELTA": 0
+      }
+    },
+    {
+      "date": "2026-09-10",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 60,
+        "Total Cost": 3850890.26,
+        "Unrealized P&L": -27531.26,
+        "Unrealized %": -0.71,
+        "Realized P&L": 497.31,
+        "Cash Balance": 6149607.05,
+        "Net Asset Value": 9972966.05,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9972966.05,
+        "Max Drawdown (%)": 0.27,
+        "Relative Drawdown": 0.002703395273930952,
+        "Calmar Ratio": -1.0,
+        "Previous Day Max DD (%)": 0.27,
+        "Buy Order Count": 62,
+        "Sell Order Count": 2,
+        "Round-Trip Count": 2,
+        "Profitable Round-Trips": 2,
+        "Win Rate": 100.0,
+        "Expected Payoff": 248.65,
+        "Avg Gain": 248.65,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3854,
+        "Return rate": -0.2703395273930952,
+        "Benchmark Return": -0.11633704503905519,
+        "Benchmark Max DD": 0.11633704503905519,
+        "Excess Return": -0.15400248235404002
+      },
+      "pending_rebuy": {
+        "PTTEP": 300
+      },
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-11",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 60,
+        "Total Cost": 3820689.61,
+        "Unrealized P&L": -68155.61,
+        "Unrealized %": -1.78,
+        "Realized P&L": 1541.08,
+        "Cash Balance": 6180851.47,
+        "Net Asset Value": 9933385.47,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9933385.47,
+        "Max Drawdown (%)": 0.67,
+        "Relative Drawdown": 0.006661453445430845,
+        "Calmar Ratio": -1.0,
+        "Previous Day Max DD (%)": 0.67,
+        "Buy Order Count": 63,
+        "Sell Order Count": 4,
+        "Round-Trip Count": 3,
+        "Profitable Round-Trips": 3,
+        "Win Rate": 100.0,
+        "Expected Payoff": 513.69,
+        "Avg Gain": 513.69,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3829,
+        "Return rate": -0.6661453445430845,
+        "Benchmark Return": -0.7820434694292123,
+        "Benchmark Max DD": 0.7820434694292123,
+        "Excess Return": 0.11589812488612783
+      },
+      "pending_rebuy": {
+        "PTTEP": 300
+      },
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-14",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 60,
+        "Total Cost": 3821741.38,
+        "Unrealized P&L": -84070.38,
+        "Unrealized %": -2.2,
+        "Realized P&L": 2135.6,
+        "Cash Balance": 6180394.23,
+        "Net Asset Value": 9918065.23,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9918065.23,
+        "Max Drawdown (%)": 0.82,
+        "Relative Drawdown": 0.008193477309430949,
+        "Calmar Ratio": -1.0,
+        "Previous Day Max DD (%)": 0.82,
+        "Buy Order Count": 64,
+        "Sell Order Count": 5,
+        "Round-Trip Count": 4,
+        "Profitable Round-Trips": 4,
+        "Win Rate": 100.0,
+        "Expected Payoff": 533.9,
+        "Avg Gain": 533.9,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3814,
+        "Return rate": -0.8193477309430949,
+        "Benchmark Return": -1.1716802393219263,
+        "Benchmark Max DD": 1.1716802393219263,
+        "Excess Return": 0.35233250837883145
+      },
+      "pending_rebuy": {
+        "PTTEP": 300
+      },
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-15",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 60,
+        "Total Cost": 3837668.09,
+        "Unrealized P&L": -81745.09,
+        "Unrealized %": -2.13,
+        "Realized P&L": 2432.12,
+        "Cash Balance": 6164764.03,
+        "Net Asset Value": 9920687.03,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9918065.23,
+        "Max Drawdown (%)": 0.82,
+        "Relative Drawdown": 0.008193477309430949,
+        "Calmar Ratio": -0.9680012813731264,
+        "Previous Day Max DD (%)": 0.82,
+        "Buy Order Count": 65,
+        "Sell Order Count": 6,
+        "Round-Trip Count": 5,
+        "Profitable Round-Trips": 5,
+        "Win Rate": 100.0,
+        "Expected Payoff": 486.42,
+        "Avg Gain": 486.42,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3808,
+        "Return rate": -0.7931296534430794,
+        "Benchmark Return": -1.2557014385167866,
+        "Benchmark Max DD": 1.2557014385167866,
+        "Excess Return": 0.4625717850737072
+      },
+      "pending_rebuy": {
+        "PTTEP": 200
+      },
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-16",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 61,
+        "Total Cost": 3853093.96,
+        "Unrealized P&L": -116768.96,
+        "Unrealized %": -3.03,
+        "Realized P&L": 2432.12,
+        "Cash Balance": 6149338.16,
+        "Net Asset Value": 9885663.16,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -1.0,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 66,
+        "Sell Order Count": 6,
+        "Round-Trip Count": 5,
+        "Profitable Round-Trips": 5,
+        "Win Rate": 100.0,
+        "Expected Payoff": 486.42,
+        "Avg Gain": 486.42,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3803,
+        "Return rate": -1.1433683580430782,
+        "Benchmark Return": -2.372906394844242,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": 1.229538036801164
+      },
+      "pending_rebuy": {},
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-17",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 61,
+        "Total Cost": 3853093.96,
+        "Unrealized P&L": -73642.96,
+        "Unrealized %": -1.91,
+        "Realized P&L": 2432.12,
+        "Cash Balance": 6149338.16,
+        "Net Asset Value": 9928789.16,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -0.622816219317002,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 66,
+        "Sell Order Count": 6,
+        "Round-Trip Count": 5,
+        "Profitable Round-Trips": 5,
+        "Win Rate": 100.0,
+        "Expected Payoff": 486.42,
+        "Avg Gain": 486.42,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3804,
+        "Return rate": -0.7121083580430784,
+        "Benchmark Return": -1.227078832197659,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": 0.5149704741545805
+      },
+      "pending_rebuy": {},
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-18",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 60,
+        "Total Cost": 3833861.7,
+        "Unrealized P&L": -80610.7,
+        "Unrealized %": -2.1,
+        "Realized P&L": 2567.28,
+        "Cash Balance": 6168705.57,
+        "Net Asset Value": 9921956.57,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -0.6825746516012003,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 66,
+        "Sell Order Count": 7,
+        "Round-Trip Count": 6,
+        "Profitable Round-Trips": 6,
+        "Win Rate": 100.0,
+        "Expected Payoff": 427.88,
+        "Avg Gain": 427.88,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3801,
+        "Return rate": -0.7804342586430907,
+        "Benchmark Return": -1.2280021420789204,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": 0.44756788343582976
+      },
+      "pending_rebuy": {
+        "BBL": 100
+      },
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-21",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 58,
+        "Total Cost": 3746690.51,
+        "Unrealized P&L": -63232.51,
+        "Unrealized %": -1.69,
+        "Realized P&L": 3507.53,
+        "Cash Balance": 6256817.02,
+        "Net Asset Value": 9940275.02,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -0.5223599440344142,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 67,
+        "Sell Order Count": 10,
+        "Round-Trip Count": 9,
+        "Profitable Round-Trips": 9,
+        "Win Rate": 100.0,
+        "Expected Payoff": 389.73,
+        "Avg Gain": 389.73,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3791,
+        "Return rate": -0.5972498315181024,
+        "Benchmark Return": -0.49858733588165605,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": -0.09866249563644636
+      },
+      "pending_rebuy": {
+        "SCB": 300,
+        "TCAP": 500,
+        "BBL": 100
+      },
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-22",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 60,
+        "Total Cost": 3810798.02,
+        "Unrealized P&L": -53513.02,
+        "Unrealized %": -1.4,
+        "Realized P&L": 5302.56,
+        "Cash Balance": 6194504.53,
+        "Net Asset Value": 9951789.53,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -0.4216529798788942,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 70,
+        "Sell Order Count": 12,
+        "Round-Trip Count": 10,
+        "Profitable Round-Trips": 10,
+        "Win Rate": 100.0,
+        "Expected Payoff": 530.26,
+        "Avg Gain": 530.26,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3789,
+        "Return rate": -0.4821046752681024,
+        "Benchmark Return": -0.2271342307905413,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": -0.2549704444775611
+      },
+      "pending_rebuy": {
+        "SCB": 300
+      },
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-23",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 60,
+        "Total Cost": 3812901.55,
+        "Unrealized P&L": -38927.55,
+        "Unrealized %": -1.02,
+        "Realized P&L": 7097.59,
+        "Cash Balance": 6194196.03,
+        "Net Asset Value": 9968170.03,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -0.2783876767963746,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 71,
+        "Sell Order Count": 13,
+        "Round-Trip Count": 11,
+        "Profitable Round-Trips": 11,
+        "Win Rate": 100.0,
+        "Expected Payoff": 645.24,
+        "Avg Gain": 645.24,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3789,
+        "Return rate": -0.31829966091809797,
+        "Benchmark Return": -0.041548944656809916,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": -0.27675071626128805
+      },
+      "pending_rebuy": {
+        "SCB": 300
+      },
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-24",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 59,
+        "Total Cost": 3791340.39,
+        "Unrealized P&L": -57387.39,
+        "Unrealized %": -1.51,
+        "Realized P&L": 8120.92,
+        "Cash Balance": 6216780.53,
+        "Net Asset Value": 9950733.53,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -0.43088887634280193,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 72,
+        "Sell Order Count": 15,
+        "Round-Trip Count": 13,
+        "Profitable Round-Trips": 13,
+        "Win Rate": 100.0,
+        "Expected Payoff": 624.69,
+        "Avg Gain": 624.69,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3786,
+        "Return rate": -0.4926647070430964,
+        "Benchmark Return": -0.5262866323195433,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": 0.03362192527644692
+      },
+      "pending_rebuy": {
+        "SCB": 200,
+        "TOP": 100
+      },
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-25",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 61,
+        "Total Cost": 3829754.82,
+        "Unrealized P&L": -71923.82,
+        "Unrealized %": -1.88,
+        "Realized P&L": 8120.92,
+        "Cash Balance": 6178366.11,
+        "Net Asset Value": 9936197.11,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -0.5580257177880118,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 74,
+        "Sell Order Count": 15,
+        "Round-Trip Count": 13,
+        "Profitable Round-Trips": 13,
+        "Win Rate": 100.0,
+        "Expected Payoff": 624.69,
+        "Avg Gain": 624.69,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3786,
+        "Return rate": -0.6380289486930892,
+        "Benchmark Return": -0.5770686757889683,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": -0.06096027290412098
+      },
+      "pending_rebuy": {},
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-28",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 61,
+        "Total Cost": 3829754.82,
+        "Unrealized P&L": -84335.82,
+        "Unrealized %": -2.2,
+        "Realized P&L": 8120.92,
+        "Cash Balance": 6178366.11,
+        "Net Asset Value": 9923785.11,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -0.6665821590493708,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 74,
+        "Sell Order Count": 15,
+        "Round-Trip Count": 13,
+        "Profitable Round-Trips": 13,
+        "Win Rate": 100.0,
+        "Expected Payoff": 624.69,
+        "Avg Gain": 624.69,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3785,
+        "Return rate": -0.7621489486930891,
+        "Benchmark Return": -0.7691171310915302,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": 0.006968182398441103
+      },
+      "pending_rebuy": {},
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-29",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 61,
+        "Total Cost": 3829754.82,
+        "Unrealized P&L": -110916.82,
+        "Unrealized %": -2.9,
+        "Realized P&L": 8120.92,
+        "Cash Balance": 6178366.11,
+        "Net Asset Value": 9897204.11,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9885663.16,
+        "Max Drawdown (%)": 1.14,
+        "Relative Drawdown": 0.011433683580430782,
+        "Calmar Ratio": -0.8990619177641779,
+        "Previous Day Max DD (%)": 1.14,
+        "Buy Order Count": 74,
+        "Sell Order Count": 15,
+        "Round-Trip Count": 13,
+        "Profitable Round-Trips": 13,
+        "Win Rate": 100.0,
+        "Expected Payoff": 624.69,
+        "Avg Gain": 624.69,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3783,
+        "Return rate": -1.0279589486930891,
+        "Benchmark Return": -1.6250253910217265,
+        "Benchmark Max DD": 2.372906394844242,
+        "Excess Return": 0.5970664423286374
+      },
+      "pending_rebuy": {},
+      "unfilled_entry": {}
+    },
+    {
+      "date": "2026-09-30",
+      "summary": {
+        "Owner": "harvest_r21_74d0a7be5e",
+        "Number of Stocks": 61,
+        "Total Cost": 3829754.82,
+        "Unrealized P&L": -206448.82,
+        "Unrealized %": -5.39,
+        "Realized P&L": 8120.92,
+        "Cash Balance": 6178366.11,
+        "Net Asset Value": 9801672.11,
+        "Max NAV": 10000000.0,
+        "Min NAV": 9801672.11,
+        "Max Drawdown (%)": 1.98,
+        "Relative Drawdown": 0.01983278948693089,
+        "Calmar Ratio": -1.0,
+        "Previous Day Max DD (%)": 1.98,
+        "Buy Order Count": 74,
+        "Sell Order Count": 15,
+        "Round-Trip Count": 13,
+        "Profitable Round-Trips": 13,
+        "Win Rate": 100.0,
+        "Expected Payoff": 624.69,
+        "Avg Gain": 624.69,
+        "Avg Loss": 0.0,
+        "Average Exposure": 0.3777,
+        "Return rate": -1.983278948693089,
+        "Benchmark Return": -4.099495872804818,
+        "Benchmark Max DD": 4.099495872804818,
+        "Excess Return": 2.116216924111729
+      },
+      "pending_rebuy": {},
+      "unfilled_entry": {}
+    }
+  ],
+  "entries": {
+    "BANPU": {
+      "target_shares": 11200,
+      "filled_shares": 4200,
+      "intended_lot_shares": [
+        11200
+      ]
+    },
+    "BJC": {
+      "target_shares": 10300,
+      "filled_shares": 600,
+      "intended_lot_shares": [
+        10300
+      ]
+    },
+    "CRC": {
+      "target_shares": 6000,
+      "filled_shares": 500,
+      "intended_lot_shares": [
+        6000
+      ]
+    },
+    "GPSC": {
+      "target_shares": 3400,
+      "filled_shares": 1900,
+      "intended_lot_shares": [
+        3400
+      ]
+    },
+    "GULF": {
+      "target_shares": 2700,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        2700
+      ]
+    },
+    "IVL": {
+      "target_shares": 6500,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        6500
+      ]
+    },
+    "PTT": {
+      "target_shares": 4000,
+      "filled_shares": 4000,
+      "intended_lot_shares": [
+        4000
+      ]
+    },
+    "PTTEP": {
+      "target_shares": 1100,
+      "filled_shares": 1100,
+      "intended_lot_shares": [
+        300,
+        300,
+        300,
+        200
+      ]
+    },
+    "RATCH": {
+      "target_shares": 4500,
+      "filled_shares": 1000,
+      "intended_lot_shares": [
+        4500
+      ]
+    },
+    "TOP": {
+      "target_shares": 2600,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        700,
+        700,
+        600,
+        600
+      ]
+    },
+    "TRUE": {
+      "target_shares": 13200,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        13200
+      ]
+    },
+    "WHA": {
+      "target_shares": 35700,
+      "filled_shares": 35700,
+      "intended_lot_shares": [
+        35700
+      ]
+    },
+    "BH": {
+      "target_shares": 800,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "KKP": {
+      "target_shares": 1400,
+      "filled_shares": 1000,
+      "intended_lot_shares": [
+        1400
+      ]
+    },
+    "BCP": {
+      "target_shares": 3000,
+      "filled_shares": 3000,
+      "intended_lot_shares": [
+        3000
+      ]
+    },
+    "HMPRO": {
+      "target_shares": 27500,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        27500
+      ]
+    },
+    "OSP": {
+      "target_shares": 10500,
+      "filled_shares": 10500,
+      "intended_lot_shares": [
+        10500
+      ]
+    },
+    "TU": {
+      "target_shares": 13200,
+      "filled_shares": 5000,
+      "intended_lot_shares": [
+        13200
+      ]
+    },
+    "CPF": {
+      "target_shares": 7300,
+      "filled_shares": 3000,
+      "intended_lot_shares": [
+        7300
+      ]
+    },
+    "MINT": {
+      "target_shares": 7700,
+      "filled_shares": 1000,
+      "intended_lot_shares": [
+        7700
+      ]
+    },
+    "MTC": {
+      "target_shares": 5700,
+      "filled_shares": 4600,
+      "intended_lot_shares": [
+        5700
+      ]
+    },
+    "TTB": {
+      "target_shares": 59000,
+      "filled_shares": 4700,
+      "intended_lot_shares": [
+        59000
+      ]
+    },
+    "CPALL": {
+      "target_shares": 3700,
+      "filled_shares": 1000,
+      "intended_lot_shares": [
+        3700
+      ]
+    },
+    "TFG": {
+      "target_shares": 17100,
+      "filled_shares": 17100,
+      "intended_lot_shares": [
+        17100
+      ]
+    },
+    "BDMS": {
+      "target_shares": 8600,
+      "filled_shares": 7000,
+      "intended_lot_shares": [
+        8600
+      ]
+    },
+    "TIDLOR": {
+      "target_shares": 9200,
+      "filled_shares": 1000,
+      "intended_lot_shares": [
+        9200
+      ]
+    },
+    "BEM": {
+      "target_shares": 25500,
+      "filled_shares": 1200,
+      "intended_lot_shares": [
+        25500
+      ]
+    },
+    "EGCO": {
+      "target_shares": 1300,
+      "filled_shares": 1300,
+      "intended_lot_shares": [
+        1300
+      ]
+    },
+    "OR": {
+      "target_shares": 13700,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        13700
+      ]
+    },
+    "THAI": {
+      "target_shares": 30100,
+      "filled_shares": 10500,
+      "intended_lot_shares": [
+        30100
+      ]
+    },
+    "KTC": {
+      "target_shares": 4600,
+      "filled_shares": 4600,
+      "intended_lot_shares": [
+        4600
+      ]
+    },
+    "SCC": {
+      "target_shares": 600,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        600
+      ]
+    },
+    "TISCO": {
+      "target_shares": 1300,
+      "filled_shares": 900,
+      "intended_lot_shares": [
+        1300
+      ]
+    },
+    "CCET": {
+      "target_shares": 18000,
+      "filled_shares": 18000,
+      "intended_lot_shares": [
+        18000
+      ]
+    },
+    "CPN": {
+      "target_shares": 2600,
+      "filled_shares": 200,
+      "intended_lot_shares": [
+        2600
+      ]
+    },
+    "TCAP": {
+      "target_shares": 2000,
+      "filled_shares": 2000,
+      "intended_lot_shares": [
+        500,
+        500,
+        500,
+        500
+      ]
+    },
+    "ADVANC": {
+      "target_shares": 400,
+      "filled_shares": 400,
+      "intended_lot_shares": [
+        100,
+        100,
+        100,
+        100
+      ]
+    },
+    "KBANK": {
+      "target_shares": 700,
+      "filled_shares": 300,
+      "intended_lot_shares": [
+        700
+      ]
+    },
+    "AWC": {
+      "target_shares": 55200,
+      "filled_shares": 300,
+      "intended_lot_shares": [
+        55200
+      ]
+    },
+    "AOT": {
+      "target_shares": 2700,
+      "filled_shares": 2300,
+      "intended_lot_shares": [
+        2700
+      ]
+    },
+    "COM7": {
+      "target_shares": 5800,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        5800
+      ]
+    },
+    "BBL": {
+      "target_shares": 900,
+      "filled_shares": 100,
+      "intended_lot_shares": [
+        300,
+        200,
+        200,
+        200
+      ]
+    },
+    "SCGP": {
+      "target_shares": 5800,
+      "filled_shares": 5800,
+      "intended_lot_shares": [
+        5800
+      ]
+    },
+    "SCB": {
+      "target_shares": 1100,
+      "filled_shares": 1100,
+      "intended_lot_shares": [
+        300,
+        300,
+        300,
+        200
+      ]
+    },
+    "PTTGC": {
+      "target_shares": 3600,
+      "filled_shares": 3600,
+      "intended_lot_shares": [
+        3600
+      ]
+    },
+    "DELTA": {
+      "target_shares": 600,
+      "filled_shares": 600,
+      "intended_lot_shares": [
+        200,
+        200,
+        100,
+        100
+      ]
+    }
+  },
+  "orders": [
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "BANPU",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 11200,
+      "filled": 4200,
+      "day_cap": 4200,
+      "tick_available": 4200,
+      "cancelled": 7000,
+      "response": "Market order for BANPU (Vol: 11200, Price: 15.3, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:10",
+      "symbol": "BJC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 10300,
+      "filled": 600,
+      "day_cap": 600,
+      "tick_available": 600,
+      "cancelled": 9700,
+      "response": "Market order for BJC (Vol: 10300, Price: 16.6, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:59:13",
+      "symbol": "CRC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 6000,
+      "filled": 500,
+      "day_cap": 500,
+      "tick_available": 500,
+      "cancelled": 5500,
+      "response": "Market order for CRC (Vol: 6000, Price: 28.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "GPSC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 3400,
+      "filled": 1900,
+      "day_cap": 1900,
+      "tick_available": 1900,
+      "cancelled": 1500,
+      "response": "Market order for GPSC (Vol: 3400, Price: 50.25, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "GULF",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 2700,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 2600,
+      "response": "Market order for GULF (Vol: 2700, Price: 62.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "IVL",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 6500,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 6400,
+      "response": "Market order for IVL (Vol: 6500, Price: 26.25, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "PTT",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 4000,
+      "filled": 4000,
+      "day_cap": 188100,
+      "tick_available": 188100,
+      "cancelled": 0,
+      "response": "Market order for PTT (Vol: 4000, Price: 42.25, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "PTTEP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 20000,
+      "tick_available": 20000,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 300, Price: 152.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "PTTEP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 19700,
+      "tick_available": 19700,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 300, Price: 152.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "PTTEP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 19400,
+      "tick_available": 19400,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 300, Price: 152.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "PTTEP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 200,
+      "day_cap": 19100,
+      "tick_available": 19100,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 200, Price: 152.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 10:00:16",
+      "symbol": "RATCH",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 4500,
+      "filled": 1000,
+      "day_cap": 1000,
+      "tick_available": 1000,
+      "cancelled": 3500,
+      "response": "Market order for RATCH (Vol: 4500, Price: 37.75, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "TOP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 700,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 600,
+      "response": "Market order for TOP (Vol: 700, Price: 66.25, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "TOP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 700,
+      "filled": 0,
+      "day_cap": 0,
+      "tick_available": 0,
+      "cancelled": 700,
+      "response": "[ERROR] Order for TOP (Vol: 700, Price: 66.25, Side: Buy) skipped due to Order's buy volume exceeds the cumulative sell volume from the daily ticks."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "TOP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 600,
+      "filled": 0,
+      "day_cap": 0,
+      "tick_available": 0,
+      "cancelled": 600,
+      "response": "[ERROR] Order for TOP (Vol: 600, Price: 66.25, Side: Buy) skipped due to Order's buy volume exceeds the cumulative sell volume from the daily ticks."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "TOP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 600,
+      "filled": 0,
+      "day_cap": 0,
+      "tick_available": 0,
+      "cancelled": 600,
+      "response": "[ERROR] Order for TOP (Vol: 600, Price: 66.25, Side: Buy) skipped due to Order's buy volume exceeds the cumulative sell volume from the daily ticks."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:09",
+      "symbol": "TRUE",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 13200,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 13100,
+      "response": "Market order for TRUE (Vol: 13200, Price: 13.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:12",
+      "symbol": "WHA",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 35700,
+      "filled": 35700,
+      "day_cap": 50100,
+      "tick_available": 50100,
+      "cancelled": 0,
+      "response": "Market order for WHA (Vol: 35700, Price: 4.84, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:13",
+      "symbol": "BH",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 100,
+      "response": "Market order for BH (Vol: 200, Price: 198.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:13",
+      "symbol": "BH",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 0,
+      "day_cap": 0,
+      "tick_available": 0,
+      "cancelled": 200,
+      "response": "[ERROR] Order for BH (Vol: 200, Price: 198.0, Side: Buy) skipped due to Order's buy volume exceeds the cumulative sell volume from the daily ticks."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:13",
+      "symbol": "BH",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 0,
+      "day_cap": 0,
+      "tick_available": 0,
+      "cancelled": 200,
+      "response": "[ERROR] Order for BH (Vol: 200, Price: 198.0, Side: Buy) skipped due to Order's buy volume exceeds the cumulative sell volume from the daily ticks."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:13",
+      "symbol": "BH",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 0,
+      "day_cap": 0,
+      "tick_available": 0,
+      "cancelled": 200,
+      "response": "[ERROR] Order for BH (Vol: 200, Price: 198.0, Side: Buy) skipped due to Order's buy volume exceeds the cumulative sell volume from the daily ticks."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:10",
+      "symbol": "KKP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 1400,
+      "filled": 1000,
+      "day_cap": 1000,
+      "tick_available": 1000,
+      "cancelled": 400,
+      "response": "Market order for KKP (Vol: 1400, Price: 116.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:29",
+      "symbol": "BCP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 3000,
+      "filled": 3000,
+      "day_cap": 20000,
+      "tick_available": 20000,
+      "cancelled": 0,
+      "response": "Market order for BCP (Vol: 3000, Price: 56.75, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:56",
+      "symbol": "HMPRO",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 27500,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 27400,
+      "response": "Market order for HMPRO (Vol: 27500, Price: 6.25, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 10:00:38",
+      "symbol": "OSP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 10500,
+      "filled": 10500,
+      "day_cap": 34300,
+      "tick_available": 34300,
+      "cancelled": 0,
+      "response": "Market order for OSP (Vol: 10500, Price: 16.4, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:58:45",
+      "symbol": "TU",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 13200,
+      "filled": 5000,
+      "day_cap": 5000,
+      "tick_available": 5000,
+      "cancelled": 8200,
+      "response": "Market order for TU (Vol: 13200, Price: 13.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 10:01:00",
+      "symbol": "CPF",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 7300,
+      "filled": 3000,
+      "day_cap": 3000,
+      "tick_available": 3000,
+      "cancelled": 4300,
+      "response": "Market order for CPF (Vol: 7300, Price: 23.6, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:23",
+      "symbol": "MINT",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 7700,
+      "filled": 1000,
+      "day_cap": 1000,
+      "tick_available": 1000,
+      "cancelled": 6700,
+      "response": "Market order for MINT (Vol: 7700, Price: 22.3, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 10:00:06",
+      "symbol": "MTC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 5700,
+      "filled": 4600,
+      "day_cap": 4600,
+      "tick_available": 4600,
+      "cancelled": 1100,
+      "response": "Market order for MTC (Vol: 5700, Price: 30.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:40",
+      "symbol": "TTB",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 59000,
+      "filled": 4700,
+      "day_cap": 4700,
+      "tick_available": 4700,
+      "cancelled": 54300,
+      "response": "Market order for TTB (Vol: 59000, Price: 2.92, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:58:33",
+      "symbol": "CPALL",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 3700,
+      "filled": 1000,
+      "day_cap": 1000,
+      "tick_available": 1000,
+      "cancelled": 2700,
+      "response": "Market order for CPALL (Vol: 3700, Price: 46.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:58:37",
+      "symbol": "TFG",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 17100,
+      "filled": 17100,
+      "day_cap": 20000,
+      "tick_available": 20000,
+      "cancelled": 0,
+      "response": "Market order for TFG (Vol: 17100, Price: 10.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:57:49",
+      "symbol": "BDMS",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 8600,
+      "filled": 7000,
+      "day_cap": 7000,
+      "tick_available": 7000,
+      "cancelled": 1600,
+      "response": "Market order for BDMS (Vol: 8600, Price: 20.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:57:56",
+      "symbol": "TIDLOR",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 9200,
+      "filled": 1000,
+      "day_cap": 1000,
+      "tick_available": 1000,
+      "cancelled": 8200,
+      "response": "Market order for TIDLOR (Vol: 9200, Price: 18.6, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:58:43",
+      "symbol": "BEM",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 25500,
+      "filled": 1200,
+      "day_cap": 1200,
+      "tick_available": 1200,
+      "cancelled": 24300,
+      "response": "Market order for BEM (Vol: 25500, Price: 6.75, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 10:01:51",
+      "symbol": "EGCO",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 1300,
+      "filled": 1300,
+      "day_cap": 4000,
+      "tick_available": 4000,
+      "cancelled": 0,
+      "response": "Market order for EGCO (Vol: 1300, Price: 131.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:59:52",
+      "symbol": "OR",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 13700,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 13600,
+      "response": "Market order for OR (Vol: 13700, Price: 12.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 10:01:47",
+      "symbol": "THAI",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 30100,
+      "filled": 10500,
+      "day_cap": 10500,
+      "tick_available": 10500,
+      "cancelled": 19600,
+      "response": "Market order for THAI (Vol: 30100, Price: 5.7, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 10:00:03",
+      "symbol": "KTC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 4600,
+      "filled": 4600,
+      "day_cap": 35000,
+      "tick_available": 35000,
+      "cancelled": 0,
+      "response": "Market order for KTC (Vol: 4600, Price: 37.25, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:59:02",
+      "symbol": "SCC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 600,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 500,
+      "response": "Market order for SCC (Vol: 600, Price: 266.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:57:03",
+      "symbol": "TISCO",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 1300,
+      "filled": 900,
+      "day_cap": 900,
+      "tick_available": 900,
+      "cancelled": 400,
+      "response": "Market order for TISCO (Vol: 1300, Price: 125.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:57",
+      "symbol": "CCET",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 18000,
+      "filled": 18000,
+      "day_cap": 69000,
+      "tick_available": 69000,
+      "cancelled": 0,
+      "response": "Market order for CCET (Vol: 18000, Price: 9.55, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:59:19",
+      "symbol": "CPN",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 2600,
+      "filled": 200,
+      "day_cap": 200,
+      "tick_available": 200,
+      "cancelled": 2400,
+      "response": "Market order for CPN (Vol: 2600, Price: 64.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:58",
+      "symbol": "TCAP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 500,
+      "filled": 500,
+      "day_cap": 2000,
+      "tick_available": 2000,
+      "cancelled": 0,
+      "response": "Market order for TCAP (Vol: 500, Price: 83.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:58",
+      "symbol": "TCAP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 500,
+      "filled": 500,
+      "day_cap": 1500,
+      "tick_available": 1500,
+      "cancelled": 0,
+      "response": "Market order for TCAP (Vol: 500, Price: 83.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:58",
+      "symbol": "TCAP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 500,
+      "filled": 500,
+      "day_cap": 1000,
+      "tick_available": 1000,
+      "cancelled": 0,
+      "response": "Market order for TCAP (Vol: 500, Price: 83.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:58",
+      "symbol": "TCAP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 500,
+      "filled": 500,
+      "day_cap": 500,
+      "tick_available": 500,
+      "cancelled": 0,
+      "response": "Market order for TCAP (Vol: 500, Price: 83.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:20",
+      "symbol": "ADVANC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 400,
+      "tick_available": 400,
+      "cancelled": 0,
+      "response": "Market order for ADVANC (Vol: 100, Price: 353.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:20",
+      "symbol": "ADVANC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 300,
+      "tick_available": 300,
+      "cancelled": 0,
+      "response": "Market order for ADVANC (Vol: 100, Price: 353.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:20",
+      "symbol": "ADVANC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 200,
+      "tick_available": 200,
+      "cancelled": 0,
+      "response": "Market order for ADVANC (Vol: 100, Price: 353.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:20",
+      "symbol": "ADVANC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 0,
+      "response": "Market order for ADVANC (Vol: 100, Price: 353.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:15",
+      "symbol": "KBANK",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 700,
+      "filled": 300,
+      "day_cap": 300,
+      "tick_available": 300,
+      "cancelled": 400,
+      "response": "Market order for KBANK (Vol: 700, Price: 247.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:59:00",
+      "symbol": "AWC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 55200,
+      "filled": 300,
+      "day_cap": 300,
+      "tick_available": 300,
+      "cancelled": 54900,
+      "response": "Market order for AWC (Vol: 55200, Price: 3.12, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:24",
+      "symbol": "AOT",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 2700,
+      "filled": 2300,
+      "day_cap": 2300,
+      "tick_available": 2300,
+      "cancelled": 400,
+      "response": "Market order for AOT (Vol: 2700, Price: 63.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:58:42",
+      "symbol": "COM7",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 5800,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 5700,
+      "response": "Market order for COM7 (Vol: 5800, Price: 29.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:56",
+      "symbol": "BBL",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 200,
+      "response": "Market order for BBL (Vol: 300, Price: 191.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:56",
+      "symbol": "BBL",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 0,
+      "day_cap": 0,
+      "tick_available": 0,
+      "cancelled": 200,
+      "response": "[ERROR] Order for BBL (Vol: 200, Price: 191.5, Side: Buy) skipped due to Order's buy volume exceeds the cumulative sell volume from the daily ticks."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:56",
+      "symbol": "BBL",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 0,
+      "day_cap": 0,
+      "tick_available": 0,
+      "cancelled": 200,
+      "response": "[ERROR] Order for BBL (Vol: 200, Price: 191.5, Side: Buy) skipped due to Order's buy volume exceeds the cumulative sell volume from the daily ticks."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:56",
+      "symbol": "BBL",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 0,
+      "day_cap": 0,
+      "tick_available": 0,
+      "cancelled": 200,
+      "response": "[ERROR] Order for BBL (Vol: 200, Price: 191.5, Side: Buy) skipped due to Order's buy volume exceeds the cumulative sell volume from the daily ticks."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 10:01:26",
+      "symbol": "SCGP",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 5800,
+      "filled": 5800,
+      "day_cap": 14700,
+      "tick_available": 14700,
+      "cancelled": 0,
+      "response": "Market order for SCGP (Vol: 5800, Price: 29.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:57",
+      "symbol": "SCB",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 60000,
+      "tick_available": 60000,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 300, Price: 150.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:57",
+      "symbol": "SCB",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 59700,
+      "tick_available": 59700,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 300, Price: 150.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:57",
+      "symbol": "SCB",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 59400,
+      "tick_available": 59400,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 300, Price: 150.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:56:57",
+      "symbol": "SCB",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 200,
+      "day_cap": 59100,
+      "tick_available": 59100,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 200, Price: 150.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:57:14",
+      "symbol": "PTTGC",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 3600,
+      "filled": 3600,
+      "day_cap": 4000,
+      "tick_available": 4000,
+      "cancelled": 0,
+      "response": "Market order for PTTGC (Vol: 3600, Price: 47.25, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:57:31",
+      "symbol": "DELTA",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 200,
+      "day_cap": 30200,
+      "tick_available": 30200,
+      "cancelled": 0,
+      "response": "Market order for DELTA (Vol: 200, Price: 276.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:57:31",
+      "symbol": "DELTA",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 200,
+      "day_cap": 30000,
+      "tick_available": 30000,
+      "cancelled": 0,
+      "response": "Market order for DELTA (Vol: 200, Price: 276.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:57:31",
+      "symbol": "DELTA",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 29800,
+      "tick_available": 29800,
+      "cancelled": 0,
+      "response": "Market order for DELTA (Vol: 100, Price: 276.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 09:57:31",
+      "symbol": "DELTA",
+      "kind": "entry",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 29700,
+      "tick_available": 29700,
+      "cancelled": 0,
+      "response": "Market order for DELTA (Vol: 100, Price: 276.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-09",
+      "timestamp": "2026-09-09 10:00:45",
+      "symbol": "TOP",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 2568600,
+      "tick_available": 20000,
+      "cancelled": 0,
+      "response": "Market order for TOP (Vol: 100, Price: 67.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-10",
+      "timestamp": "2026-09-10 09:57:35",
+      "symbol": "PTTEP",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 10200,
+      "tick_available": 10200,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 300, Price: 155.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-10",
+      "timestamp": "2026-09-10 09:57:35",
+      "symbol": "TOP",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 0,
+      "response": "Market order for TOP (Vol: 100, Price: 70.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-11",
+      "timestamp": "2026-09-11 09:59:31",
+      "symbol": "PTTEP",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 200,
+      "response": "Market order for PTTEP (Vol: 300, Price: 157.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-11",
+      "timestamp": "2026-09-11 09:59:33",
+      "symbol": "PTTEP",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 300,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 200,
+      "response": "Market order for PTTEP (Vol: 300, Price: 157.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-11",
+      "timestamp": "2026-09-11 09:59:50",
+      "symbol": "PTTEP",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 200,
+      "filled": 200,
+      "day_cap": 5000,
+      "tick_available": 5000,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 200, Price: 157.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-14",
+      "timestamp": "2026-09-14 09:55:03",
+      "symbol": "PTTEP",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 2600,
+      "tick_available": 2600,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 300, Price: 156.0, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-14",
+      "timestamp": "2026-09-14 09:55:03",
+      "symbol": "PTTEP",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 700,
+      "tick_available": 700,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 300, Price: 156.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-15",
+      "timestamp": "2026-09-15 09:59:20",
+      "symbol": "PTTEP",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 18500,
+      "tick_available": 18500,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 300, Price: 154.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-15",
+      "timestamp": "2026-09-15 10:02:20",
+      "symbol": "PTTEP",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 200,
+      "filled": 200,
+      "day_cap": 791200,
+      "tick_available": 11000,
+      "cancelled": 0,
+      "response": "Market order for PTTEP (Vol: 200, Price: 155.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-16",
+      "timestamp": "2026-09-16 09:57:10",
+      "symbol": "PTTEP",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 100,
+      "response": "Market order for PTTEP (Vol: 200, Price: 153.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-18",
+      "timestamp": "2026-09-18 10:00:16",
+      "symbol": "BBL",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 391500,
+      "tick_available": 4000,
+      "cancelled": 0,
+      "response": "Market order for BBL (Vol: 100, Price: 194.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-21",
+      "timestamp": "2026-09-21 09:56:29",
+      "symbol": "BBL",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 0,
+      "response": "Market order for BBL (Vol: 100, Price: 193.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-21",
+      "timestamp": "2026-09-21 09:56:41",
+      "symbol": "SCB",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 1000,
+      "tick_available": 1000,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 300, Price: 153.0, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-21",
+      "timestamp": "2026-09-21 14:45:40",
+      "symbol": "TCAP",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 500,
+      "filled": 500,
+      "day_cap": 808500,
+      "tick_available": 500,
+      "cancelled": 0,
+      "response": "Market order for TCAP (Vol: 500, Price: 85.0, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-21",
+      "timestamp": "2026-09-21 14:10:00",
+      "symbol": "BBL",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 7749600,
+      "tick_available": 1300,
+      "cancelled": 0,
+      "response": "Market order for BBL (Vol: 100, Price: 196.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-22",
+      "timestamp": "2026-09-22 09:55:12",
+      "symbol": "BBL",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 3900,
+      "tick_available": 3900,
+      "cancelled": 0,
+      "response": "Market order for BBL (Vol: 100, Price: 196.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-22",
+      "timestamp": "2026-09-22 09:55:11",
+      "symbol": "SCB",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 30200,
+      "tick_available": 30200,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 300, Price: 157.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-22",
+      "timestamp": "2026-09-22 09:55:12",
+      "symbol": "TCAP",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 500,
+      "filled": 500,
+      "day_cap": 12900,
+      "tick_available": 12900,
+      "cancelled": 0,
+      "response": "Market order for TCAP (Vol: 500, Price: 84.25, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-22",
+      "timestamp": "2026-09-22 09:55:23",
+      "symbol": "SCB",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 300,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 200,
+      "response": "Market order for SCB (Vol: 300, Price: 157.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-22",
+      "timestamp": "2026-09-22 09:55:23",
+      "symbol": "SCB",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 200,
+      "filled": 200,
+      "day_cap": 200,
+      "tick_available": 200,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 200, Price: 157.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-23",
+      "timestamp": "2026-09-23 09:55:35",
+      "symbol": "SCB",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 71100,
+      "tick_available": 71100,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 300, Price: 157.0, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-23",
+      "timestamp": "2026-09-23 09:55:35",
+      "symbol": "SCB",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 300,
+      "filled": 300,
+      "day_cap": 600,
+      "tick_available": 600,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 300, Price: 157.5, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-24",
+      "timestamp": "2026-09-24 09:58:44",
+      "symbol": "SCB",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 200,
+      "filled": 200,
+      "day_cap": 200,
+      "tick_available": 200,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 200, Price: 156.0, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-24",
+      "timestamp": "2026-09-24 09:58:47",
+      "symbol": "SCB",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 300,
+      "filled": 100,
+      "day_cap": 100,
+      "tick_available": 100,
+      "cancelled": 200,
+      "response": "Market order for SCB (Vol: 300, Price: 155.5, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-24",
+      "timestamp": "2026-09-24 09:58:44",
+      "symbol": "TOP",
+      "kind": "harvest",
+      "side": "Sell",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 4500,
+      "tick_available": 4500,
+      "cancelled": 0,
+      "response": "Market order for TOP (Vol: 100, Price: 72.0, Side: Sell) submitted successfully."
+    },
+    {
+      "date": "2026-09-25",
+      "timestamp": "2026-09-25 09:59:00",
+      "symbol": "TOP",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 100,
+      "filled": 100,
+      "day_cap": 1000,
+      "tick_available": 1000,
+      "cancelled": 0,
+      "response": "Market order for TOP (Vol: 100, Price: 71.25, Side: Buy) submitted successfully."
+    },
+    {
+      "date": "2026-09-25",
+      "timestamp": "2026-09-25 09:58:57",
+      "symbol": "SCB",
+      "kind": "rebuy",
+      "side": "Buy",
+      "requested": 200,
+      "filled": 200,
+      "day_cap": 300,
+      "tick_available": 300,
+      "cancelled": 0,
+      "response": "Market order for SCB (Vol: 200, Price: 155.5, Side: Buy) submitted successfully."
+    }
+  ],
+  "rebuy_checks": [
+    {
+      "date": "2026-09-10",
+      "symbol": "TOP",
+      "sold_shares": 100,
+      "requested": 100,
+      "rebought_shares": 100,
+      "matches": true
+    },
+    {
+      "date": "2026-09-11",
+      "symbol": "PTTEP",
+      "sold_shares": 300,
+      "requested": 300,
+      "rebought_shares": 100,
+      "matches": false
+    },
+    {
+      "date": "2026-09-14",
+      "symbol": "PTTEP",
+      "sold_shares": 300,
+      "requested": 300,
+      "rebought_shares": 300,
+      "matches": true
+    },
+    {
+      "date": "2026-09-15",
+      "symbol": "PTTEP",
+      "sold_shares": 300,
+      "requested": 300,
+      "rebought_shares": 300,
+      "matches": true
+    },
+    {
+      "date": "2026-09-16",
+      "symbol": "PTTEP",
+      "sold_shares": 200,
+      "requested": 200,
+      "rebought_shares": 100,
+      "matches": false
+    },
+    {
+      "date": "2026-09-21",
+      "symbol": "BBL",
+      "sold_shares": 100,
+      "requested": 100,
+      "rebought_shares": 100,
+      "matches": true
+    },
+    {
+      "date": "2026-09-22",
+      "symbol": "BBL",
+      "sold_shares": 100,
+      "requested": 100,
+      "rebought_shares": 100,
+      "matches": true
+    },
+    {
+      "date": "2026-09-22",
+      "symbol": "SCB",
+      "sold_shares": 300,
+      "requested": 300,
+      "rebought_shares": 300,
+      "matches": true
+    },
+    {
+      "date": "2026-09-22",
+      "symbol": "TCAP",
+      "sold_shares": 500,
+      "requested": 500,
+      "rebought_shares": 500,
+      "matches": true
+    },
+    {
+      "date": "2026-09-23",
+      "symbol": "SCB",
+      "sold_shares": 300,
+      "requested": 300,
+      "rebought_shares": 300,
+      "matches": true
+    },
+    {
+      "date": "2026-09-24",
+      "symbol": "SCB",
+      "sold_shares": 300,
+      "requested": 300,
+      "rebought_shares": 100,
+      "matches": false
+    },
+    {
+      "date": "2026-09-25",
+      "symbol": "TOP",
+      "sold_shares": 100,
+      "requested": 100,
+      "rebought_shares": 100,
+      "matches": true
+    },
+    {
+      "date": "2026-09-25",
+      "symbol": "SCB",
+      "sold_shares": 200,
+      "requested": 200,
+      "rebought_shares": 200,
+      "matches": true
+    }
+  ],
+  "reconciliation": {
+    "University": "",
+    "Team": "harvest_r21_74d0a7be5e",
+    "First day": "2026-09-09",
+    "Last day": "2026-09-25",
+    "Days": "12",
+    "Closed lots (table)": "13",
+    "Closed lots (engine)": "13",
+    "Open lots (table)": "61",
+    "Open lots (engine)": "61",
+    "Lots that differ": "0",
+    "Unmatched sell volume": "0",
+    "Result": "MATCH"
+  },
+  "inputs": {
+    "2026-09-09.csv": "2038a117830a5e37208d30a2975c1aa0e942ea53ff95afcbdf313ee3ee2b0b6e",
+    "2026-09-10.csv": "2f2d83a3085611e65bcdd496d490bd674505b29ab30bb2761ba63beee3164795",
+    "2026-09-11.csv": "b36f51acccec3048a3d3203be0802072bc916f0da5ae9cbca04a4c7f562288a4",
+    "2026-09-14.csv": "0ed72219eaf9e81c8447d27ae0235d8b49a20e8afc7711dd53de77a67339ed16",
+    "2026-09-15.csv": "51b0d491a5052893913cea918540dbd475c2efe1e0c9200843fc021c59a593aa",
+    "2026-09-16.csv": "cc0a1829f93c9ebb84ba13752657f16170df4c1da8dde7630474616e10e07d6b",
+    "2026-09-17.csv": "4b8e1fd57faaac7737d7b49ebbacaee66863b860ec2721c85b1a297b60e53d5b",
+    "2026-09-18.csv": "44926d430b0046b3c73200db7089c9274b2de52b59f0b9beda906b6bc5fe79ae",
+    "2026-09-21.csv": "8d6a14552072964b065b4fa10945584d14937d372d60774625e005bd26f11cc1",
+    "2026-09-22.csv": "26350985807ac6f94c5636f3a82e9f4aec067fd2b1981651706d336095ca795c",
+    "2026-09-23.csv": "fc4c04de662761b15350d8d5d9a65ba4083f7db64a85abecc5fe03445f4f438a",
+    "2026-09-24.csv": "73d3272ea3fbdd9e98d42fd249a2ecb1dac526714d6f30493d33336cbd66e27d",
+    "2026-09-25.csv": "151539c2f6aafcb9a8e17b4b5b126909a55b8b985c80b3e54dda3bc2bac37af0",
+    "2026-09-28.csv": "e918a4e46c7b7aa60b8265b36ffb89dc9c1158def9cfd92810bc824bf7e964d7",
+    "2026-09-29.csv": "7eadbd4b95b3c867e0c0bd12e6adf6319d2a2f211d3a747013927def9fd4291d",
+    "2026-09-30.csv": "441a6edfe11ff78c74bcf92fca43e3ef95206910fbc1f44150089c3ae6d5dd26"
+  },
+  "daily_results_sha256": "15e2f615a7b8a5697e42790f3062529d4e3ac1e04fac1cf5cfd9c3bc11d1a0db",
+  "plan_sha256": "fc3cf0d676571ee27e82d31de99c4ddc4ab23d6889a94ba9e40b821e51f466e7",
+  "runner_sha256": "2c932849b5c9bcef89c5475000007377bb9cc8970c02c42375b08ad91c350482",
+  "tick_table_sha256": "95d1d016dfbd99bd704724403bf4bf26e6a56bf877006f2665c6ab0f1b5787ce",
+  "commission_service_sha256": "00f8798961fade2d63536d7fa026dc8ea822d1a7b43e043d6dace5013e626184",
+  "execution_note": "First executable continuous tick; IOC remainders cancelled; no entry top-ups.",
+  "partial_order_count": 36,
+  "rejected_order_count": 9
+}
