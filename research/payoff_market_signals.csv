@@ -1,0 +1,10 @@
+Signal,Early low %,Early high %,Late low %,Late high %,p,Survives,Qualify in better third %,Now,Now in
+SET50 5-day change,32.2314,38.843,68.75,61.165,0.7336,False,38.3929,-0.0346,low
+SET50 20-day change,25.6198,45.4545,78.2609,63.6364,0.6201,False,42.8571,-0.0508,low
+SET50 63-day change,17.3554,43.8017,,58.3333,0.3536,False,42.492,-0.0737,low
+Gap to 50-day average,28.9256,45.4545,25.0,67.1875,0.4326,False,45.3815,-0.0565,low
+Gap to 120-day average,29.7521,42.9752,,59.434,0.3553,False,42.3423,-0.0505,low
+Fall from 120-day high,33.0579,45.4545,100.0,50.8108,0.5477,False,39.5425,-0.0905,low
+Volatility vs usual,31.405,33.8843,58.4906,96.4286,0.8536,False,41.6107,0.9566,low
+Stocks above 50-day avg,38.843,40.4959,57.1429,58.7413,0.4539,False,39.0152,0.3333,middle
+Stocks up over 20 days,38.2812,36.5079,78.125,65.873,0.5247,False,46.25,0.5208,high
