@@ -1,0 +1,2 @@
+# Keep archived plans, scripts and results byte-exact; their SHA-256 hashes are checked.
+* -text

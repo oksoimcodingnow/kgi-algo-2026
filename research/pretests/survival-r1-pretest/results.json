@@ -1,0 +1,276 @@
+{
+  "summary": {
+    "verdict": "STOP",
+    "full_passes": 0,
+    "total": 12,
+    "incomplete_sessions": 8,
+    "gates": {
+      "window_coverage": false,
+      "control_drawdown": true,
+      "excess": false
+    },
+    "median_exits": 33.0,
+    "median_payoff_thb": -5968.648408402712,
+    "median_exposure_pct": 45.05181765481649,
+    "median_dd_pct": 1.5932548401884628,
+    "median_control_dd_pct": 1.9225669964834324,
+    "median_excess_pp": -1.5341631461498695
+  },
+  "windows": [
+    {
+      "start": "2025-09-01",
+      "end": "2025-09-26",
+      "return_pct": 0.5254975415680097,
+      "dd_pct": 1.9661255468215177,
+      "exits": 34,
+      "mean_payoff_thb": -2217.7576983882427,
+      "exposure_pct": 43.51153419001234,
+      "control_dd_pct": 3.386965903156758,
+      "control_return_pct": 1.521282323720996,
+      "bench_dd_pct": 2.400037889103346,
+      "excess_pp": -1.8719028974799823,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    },
+    {
+      "start": "2025-09-29",
+      "end": "2025-10-28",
+      "return_pct": -1.7692693206529886,
+      "dd_pct": 2.3486606014529787,
+      "exits": 40,
+      "mean_payoff_thb": -6534.301348257511,
+      "exposure_pct": 25.16264696209587,
+      "control_dd_pct": 3.285375547253,
+      "control_return_pct": -2.010525547253006,
+      "bench_dd_pct": 3.395294117647063,
+      "excess_pp": -4.546545929705303,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    },
+    {
+      "start": "2025-10-29",
+      "end": "2025-11-25",
+      "return_pct": -1.765587633231025,
+      "dd_pct": 1.7763702887510169,
+      "exits": 37,
+      "mean_payoff_thb": -5530.115471705418,
+      "exposure_pct": 29.78802201038086,
+      "control_dd_pct": 4.988526410178018,
+      "control_return_pct": -4.54538641017802,
+      "bench_dd_pct": 4.310234030869175,
+      "excess_pp": 1.196985466184186,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    },
+    {
+      "start": "2025-11-26",
+      "end": "2025-12-25",
+      "return_pct": -0.5594195919910394,
+      "dd_pct": 1.8037404812680236,
+      "exits": 28,
+      "mean_payoff_thb": -7025.65378062858,
+      "exposure_pct": 35.503184555500525,
+      "control_dd_pct": 1.8037404812680236,
+      "control_return_pct": 0.057709518731985376,
+      "bench_dd_pct": 1.5739152341078921,
+      "excess_pp": -1.1964233948197567,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    },
+    {
+      "start": "2025-12-26",
+      "end": "2026-01-27",
+      "return_pct": 0.6909939668340304,
+      "dd_pct": 1.607627985529969,
+      "exits": 27,
+      "mean_payoff_thb": -7731.643676040752,
+      "exposure_pct": 46.885920989759505,
+      "control_dd_pct": 2.5633379855299787,
+      "control_return_pct": 2.9923520144700344,
+      "bench_dd_pct": 2.6823718062089497,
+      "excess_pp": -5.30316330974141,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    },
+    {
+      "start": "2026-01-28",
+      "end": "2026-02-24",
+      "return_pct": 6.191685833046967,
+      "dd_pct": 1.4218364582020193,
+      "exits": 14,
+      "mean_payoff_thb": -7145.500020278572,
+      "exposure_pct": 60.91717200068346,
+      "control_dd_pct": 1.5940937471225047,
+      "control_return_pct": 8.423805306333975,
+      "bench_dd_pct": 1.2488809310653548,
+      "excess_pp": -5.847923450939052,
+      "failed": [
+        "payoff"
+      ]
+    },
+    {
+      "start": "2026-02-25",
+      "end": "2026-03-25",
+      "return_pct": -8.42673304491699,
+      "dd_pct": 9.269183035255002,
+      "exits": 43,
+      "mean_payoff_thb": -21616.471246609315,
+      "exposure_pct": 29.35221895042057,
+      "control_dd_pct": 9.318844714514984,
+      "control_return_pct": -6.696844714514983,
+      "bench_dd_pct": 10.490151168117269,
+      "excess_pp": -4.184926320149707,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    },
+    {
+      "start": "2026-03-26",
+      "end": "2026-04-28",
+      "return_pct": 1.1868304268799923,
+      "dd_pct": 1.0229397204746582,
+      "exits": 32,
+      "mean_payoff_thb": -3380.4495927437565,
+      "exposure_pct": 47.93653747682219,
+      "control_dd_pct": 1.9289994120846532,
+      "control_return_pct": 1.7222764235179877,
+      "bench_dd_pct": 3.4034984892428066,
+      "excess_pp": 0.5022914227435837,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    },
+    {
+      "start": "2026-04-29",
+      "end": "2026-05-28",
+      "return_pct": 1.7398936768090456,
+      "dd_pct": 1.0863329644254738,
+      "exits": 34,
+      "mean_payoff_thb": -1432.9969257411867,
+      "exposure_pct": 37.67530262204795,
+      "control_dd_pct": 1.4355129193945326,
+      "control_return_pct": 3.545733562252029,
+      "bench_dd_pct": 1.3328471884621607,
+      "excess_pp": -2.9647207831447364,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    },
+    {
+      "start": "2026-05-29",
+      "end": "2026-06-29",
+      "return_pct": 1.4684366962449902,
+      "dd_pct": 1.5788816948469564,
+      "exits": 25,
+      "mean_payoff_thb": -6407.181345100006,
+      "exposure_pct": 49.1140830580468,
+      "control_dd_pct": 1.9161345808822117,
+      "control_return_pct": 3.0393543683080226,
+      "bench_dd_pct": 2.3469120344757233,
+      "excess_pp": -0.1512517797306323,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    },
+    {
+      "start": "2026-06-30",
+      "end": "2026-07-27",
+      "return_pct": 5.046917011944019,
+      "dd_pct": 1.5559553374990265,
+      "exits": 14,
+      "mean_payoff_thb": -2802.573005200012,
+      "exposure_pct": 67.49844028525744,
+      "control_dd_pct": 1.7993871070425826,
+      "control_return_pct": 5.6312756962699995,
+      "bench_dd_pct": 1.987198220194375,
+      "excess_pp": -0.10692167581685119,
+      "failed": [
+        "payoff"
+      ]
+    },
+    {
+      "start": "2026-07-30",
+      "end": "2026-08-27",
+      "return_pct": -0.0022475594740223315,
+      "dd_pct": 1.0520127858181905,
+      "exits": 35,
+      "mean_payoff_thb": -4472.866953905723,
+      "exposure_pct": 46.59210111962064,
+      "control_dd_pct": 0.8579854709258594,
+      "control_return_pct": 0.7564867712579915,
+      "bench_dd_pct": 1.2906019124122592,
+      "excess_pp": 0.2546663092206525,
+      "failed": [
+        "payoff",
+        "exposure"
+      ]
+    }
+  ],
+  "plan_sha256": "1ff2621f70d40e714e681782dccb290c1353ec159e5810aae27f9dccd5bcd0e5",
+  "script_sha256": "f519a61a6ea8bab9768372741c549df014be9e7c5dd83bacb5b47868b7c71093",
+  "inputs": {
+    "ADVANC.csv": "1dfcc285a6bdd9d5351330989e470c779f4586aebc7ffe0b8dcae8b38b55c655",
+    "AOT.csv": "cd1a661423e8483071597d9171810f473d1799407e3b4a633b596bb7fe49dc69",
+    "AWC.csv": "733fc265c3bd337906a14322c59255f62ffe59a0edc4f6c3972f4e5af45b9776",
+    "BANPU.csv": "94ca7901a2854738bf7c8849f64c2b0f85efdbe32466ea6533292b97bca2a4a5",
+    "BBL.csv": "96154f906833290b1f5b86f37dcf5fa2a678806a5b53653d64de85ca060fa2bd",
+    "BCP.csv": "62ba07b887edfdb756c02d0b18c223dd03e77c2de848dda5bf0b3248ffad5edc",
+    "BDMS.csv": "7d305dba37822e31eda44f65b4d5da203c5e0e4ab4ddf59ebc9871e61363648d",
+    "BEM.csv": "25f2fed136270f932a8068c0ebc28d9e24a9795b418a42c86652ae6c0c173ecb",
+    "BH.csv": "fcf08b1f5f47946cc129a579c79d10e6abe7f1d85d63357fd9fd5548b17b0425",
+    "BJC.csv": "bba4a78ab0cd6cf8e34412b258c4f12792e398770ed3777e45abec9dcff38eb6",
+    "CCET.csv": "8ebf6837bb2701d0b1403d2a4000f2079fc85d2a88399677192633552a1de90f",
+    "COM7.csv": "e73e19b37257eaed0cd2b175d38b72cbf3e3f746b70a792eb8350b9b7e69ce63",
+    "CPALL.csv": "26a7b26b5feaec69ac6efb4c90574774e7f7f4f06dac8bfa75bd7be694beb39f",
+    "CPF.csv": "a31041c69996341456a04fc5c3e1649a34b09b0233139d8c4d086b2d07aa2385",
+    "CPN.csv": "2700284cf8b4e6b80a6dfae257f84e63b7aef99d8fd4e04d44a0646aa77d9e6a",
+    "CRC.csv": "9ec3b6a1fff25c55cc62b2046d506da3d1f2806f5657e983b52d61d78f4931b9",
+    "DELTA.csv": "698c399e2053d6703b4b0c6adda5611c894ce0593abab0840e9a902ec3c90223",
+    "EGCO.csv": "9f028d64c991a084f88a1e52d0bcdd98ed7de7ad6bf194c5910a4ede94ba3a6c",
+    "GPSC.csv": "f6fb6bee3e90a0696c79310a5e82d1acd9cc6ae7dcadf076a7488e84361fae52",
+    "GULF.csv": "d3e8f3078aa5ba205224a2ea585b87173fe1190682043bbedb2f809ee3eee80d",
+    "HMPRO.csv": "0a0ad704b50e73a7ca51a315e058a8d29584291b9eac033939dbb1a4d7711fba",
+    "IVL.csv": "007c5cdb789dafe2b84227634ca44dda5269ab6c793c3b977c6ee74f21358cb0",
+    "KBANK.csv": "3728e55126af8d4a21c6748a63c18f4b9a748ac90fa5edfac824fb9e1f5de376",
+    "KKP.csv": "dea18cc25b2583825c2bda1136533142809a4dbadfebeb2c3618cb4bb752909e",
+    "KTC.csv": "242eab245075cea4da56ab8a4bd4955b12df0f3b5b0d9a4b2ebd3decde499309",
+    "LH.csv": "d3263e999d1247a560a8996c231a6c3ad3a33eb91feddbbb6996d88677fb11a0",
+    "MINT.csv": "234a92b6da647026d23caf07a07b1e9b6e663f41ac9c3d846438156605ccf53f",
+    "MRDIYT.csv": "0386d7a7f8c9f03dc85cc732b5b9cfcacb455501d6bc0b866dbde6b368e92ef5",
+    "MTC.csv": "e26bd84f6a796fdc482d99a5bf9794e2a6d2fbe86f0c4e53841b2bcf7290d5d4",
+    "OR.csv": "01df6aabf3291527a49e988d67c4e085a008de731f3079eb2941995be208a726",
+    "OSP.csv": "af62ad29ef73f0240ff08dd03196fa42d736242e99c57c7c68275a0671890822",
+    "PTT.csv": "a2a8c2220487f2df8c68dd77db3cdbf8d1781cfc8474589379d733058566633a",
+    "PTTEP.csv": "e4fc57101585fd841facc70a2414bf3c4fd85df46008d80c20808ccdd78e9d73",
+    "PTTGC.csv": "f5388bf82a8872d8d68489dfec3dce13bee6e317617480c2c7cb141c86e94646",
+    "RATCH.csv": "0043f6624f0c86b79eea5667688ac5dec9115954b220a6378081f0a867935fbb",
+    "SCB.csv": "acbe003a72dc3721678ffaff31c3515246d34b5d5a9caf822f6503594cf535d1",
+    "SCC.csv": "7150cf4b8ba96ed9e7a13bfc245b668d99e8df23fbca16fa40ffbf739d182f96",
+    "SCGP.csv": "56e5740da16f462f588fe9b5f094c98a378cf026fde92ae7f36f65292889fdd0",
+    "SET50.csv": "174a34d1935ea4687e68eb708dcb7c92b4d3a55ff4b8ddd2651e8d14d36f58df",
+    "TCAP.csv": "c1abe23738798d0bc35f3f66322765c82505ec32319c96d2fe2758d78ef69940",
+    "TFG.csv": "8812b64ec8414dee87fbcc9b98e111951ed0c60752c6a5bd6c5f48fc4bfc69fb",
+    "THAI.csv": "2538a0ac83d06c904c959ea3f7fd7825c89fdade2a7ffab4cc7d361019bf9055",
+    "TIDLOR.csv": "b709de81eaa4fb5989b06326af28ff7f338b35c6e9eda76a216433e1c7828522",
+    "TISCO.csv": "924901da7fb7d74241a7a69d878437f0bc68c0118c0dcb0c9003bb7fb5cd2229",
+    "TOP.csv": "5532d16ade6b33138b1b4a5466555edc7315200b42f62b0e4dc832e1bb2b65a2",
+    "TRUE.csv": "530c3052680b268ff95a0249a99670642136c94b18f4eaa4107425471a759d94",
+    "TTB.csv": "d2ae2795786f8c3688b4df50e4d1b03837d81c94b8ec474c0b4c2dde7169f0b4",
+    "TU.csv": "5ff7849f01edcaa9ef9a37d0fc7d33ab26ebaf057160c21ea97865282d3e8f5a",
+    "WHA.csv": "5a4f0e0e1bda8c526179db61ea54894387f0f0c53d3943fdb757e5facf98a9b2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "summary": {
+    "verdict": "STOP",
+    "full_passes": 0,
+    "total": 12,
+    "incomplete_sessions": 8,
+    "gates": {
+      "window_coverage": false,
+      "control_drawdown": 

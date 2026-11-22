@@ -1,0 +1,24 @@
+[INFO] Created new portfolio for 'harvest_r21_63730cd228'
+[OK] Summary saved to C:\Users\User\Projects\KGI-Algo\KGI-TradeSim-Work\result\harvest_r21_63730cd228\harvest_r21_63730cd228_portfolios_transaction_summary.csv
+Traceback (most recent call last):
+  File "C:\Users\User\Projects\KGI-Algo\KGI-TradeSim-Work\harvest-r2.1-pretest\run_ticks.py", line 196, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\User\Projects\KGI-Algo\KGI-TradeSim-Work\harvest-r2.1-pretest\run_ticks.py", line 152, in main
+    engine.save_summary_csv(path.stem, university_start_date="2026-09-09")
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Projects\KGI-Algo\KGI-TradeSim-Work\tradeSim\TradeSim.py", line 198, in save_summary_csv
+    self.portfolio.save_summary_csv(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        trading_date,
+        ^^^^^^^^^^^^^
+        benchmark_return=benchmark_return,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        benchmark_max_dd=benchmark_max_dd,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\User\Projects\KGI-Algo\KGI-TradeSim-Work\tradeSim\Portfolio.py", line 671, in save_summary_csv
+    daily_ticks_timestamp.strftime("%Y-%m-%d %H:%M:%S")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'strftime'

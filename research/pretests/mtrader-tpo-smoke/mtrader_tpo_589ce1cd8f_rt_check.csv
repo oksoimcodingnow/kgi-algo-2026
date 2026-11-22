@@ -1,0 +1,13 @@
+Check,Value
+University,
+Team,mtrader_tpo_589ce1cd8f
+First day,2026-09-10
+Last day,2026-09-16
+Days,5
+Closed lots (table),5
+Closed lots (engine),5
+Open lots (table),2
+Open lots (engine),2
+Lots that differ,0
+Unmatched sell volume,0
+Result,MATCH
