@@ -62,7 +62,11 @@ Last updated: 21 Nov 2026.
 - **Last-day selling** (`research/final_day_test.py`, results `research/final_day_results.csv`, fresh 20-day windows in three samples): not the fix. Qualifying windows: Sell all 28%, 51%, 31%; Close 5 chosen without looking at profit 29%, 47%, 34%. Keeping all open saves about 0.5% but has no closed trades, so it fails. In TradeSim (`tradesim/strategy/Switch_close5.py`, practice only), closing 5 moved −6.44% to −6.34%; max DD 6.34% still above the 6.15% limit, expected payoff −5,397 baht.
 - **Fair play:** KGI's docs count open positions in NAV and state no forced sale, but "improper gain" and "inappropriate trading behavior" are undefined. Do not use rules that close only winners unless KGI confirms (`ASK_KGI.md` Q9). They also cut Alpha-eligible windows (Take profit 3%: 6%, 15%, 21% vs Sell all 16%, 38%, 30%).
 - **Main blockers for honest hold portfolios:** average trade profit was positive in only 37%, 66% and 40% of windows, and the drawdown rule failed in 19-27%.
-- **Next test:** one fixed lower exposure for the whole contest (for example 60-80%), which adds no switching cost and targets the drawdown rule. It will not fix average profit.
+- **Fixed exposure** (`research/exposure_test.py`, 608 windows, Apr 2024-Nov 2026, Switch picks, sell all on last day; 29% Bull, 53% Flat, 18% Bear by SET50 ±3%). DD pass / qualifies / Alpha-eligible: 55% = 97 / 43 / 17; 80% = 85 / 37 / 21; 95% = 79 / 35 / 23. Average profit was positive in 45% at every level, so exposure does not fix it. Bear windows qualified 0.9%; Bull 57-75%.
+- **By label known at the start:** Abundance at 80% = DD pass 81, Alpha-eligible 36 (95% = 71, 36). Normal at 80% = 85, 12. Recession = qualifies 17, Alpha-eligible 5 at every level, and loses less at 55% (−1.52%) than 95% (−2.63%).
+- **Periods:** Apr 2024-Sep 2025 was the hard one (SET50 −2.25%, max DD 28.52%); Oct 2025-Sep 2026 was bull (+25.83%, 7% bear windows); Jul-Nov 2026 mostly flat (−3.97%). Worst window (13 Feb-13 Mar 2025, SET50 −12.68%, picks −1.89% at 95%) checked from raw closes; TFG +39% drove it.
+- **Working proposal (Protocol wants the best-opportunity bet, DD pass of 75%+ accepted):** set exposure once at the start: 80% in Abundance or Normal, 60% in Recession. Chosen after seeing these results, so not independently tested.
+- **Next test:** find what predicts positive average trade profit at the start, since that is the main blocker.
 
 ## Notes
 - Protocol's senior won in 2024 and is barred from winning in 2026, so use them as a mentor, not a teammate.

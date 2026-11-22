@@ -45,10 +45,10 @@ def last_day_sales(version, prices, entry, half, held):
     return np.zeros(len(held), dtype=bool)
 
 
-def run_window(closes, half, market, version):
+def run_window(closes, half, market, version, slot=SLOT):
     entry = closes[0]
-    shares = SLOT / entry
-    cash = 1 - np.sum(SLOT * (1 + half))
+    shares = slot / entry
+    cash = 1 - np.sum(slot * (1 + half))
     held, pending, profits, nav, exposure = np.ones(len(entry), dtype=bool), np.zeros(len(entry), dtype=bool), [], [], []
     for day in range(STEPS + 1):
         prices = closes[day]
@@ -72,7 +72,7 @@ def run_window(closes, half, market, version):
     trades_ok = len(profits) >= 5
     payoff_ok = bool(profits) and np.mean(profits) > 0
     qualifies = dd_ok and exposure_ok and trades_ok and payoff_ok
-    return {"ret": total * 100, "excess": (total - bench) * 100, "dd_ok": dd_ok, "trades_ok": trades_ok,
+    return {"ret": total * 100, "excess": (total - bench) * 100, "dd": max_dd(path) * 100, "dd_ok": dd_ok, "trades_ok": trades_ok,
             "payoff_ok": payoff_ok, "qualifies": qualifies, "alpha": qualifies and total >= 0 and total >= bench,
             "beat": total >= bench}
 
