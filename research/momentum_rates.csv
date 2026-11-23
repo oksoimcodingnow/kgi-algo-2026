@@ -1,0 +1,17 @@
+Exit,Version,Starts,N,Qualifies,Qualifies range,Makes money,Makes money range,Beats SET50,Beats SET50 range,Qualifies + money,Qualifies + money range,Alpha-eligible,Alpha-eligible range
+With Harvest,Defensive,All,618,99.4,99-100,44.2,33-56,38.0,29-48,44.2,33-56,9.5,5-15
+With Harvest,Defensive,Recession,100,100.0,,26.0,,58.0,,26.0,,1.0,
+With Harvest,Defensive,Normal,251,99.6,,48.6,,33.1,,48.6,,6.8,
+With Harvest,Defensive,Abundance,267,98.9,,46.8,,35.2,,46.8,,15.4,
+With Harvest,Momentum 70%,All,618,96.0,92-99,51.5,41-62,43.4,34-53,48.5,38-59,17.5,11-25
+With Harvest,Momentum 70%,Recession,100,100.0,,26.0,,58.0,,26.0,,1.0,
+With Harvest,Momentum 70%,Normal,251,99.6,,48.6,,33.1,,48.6,,6.8,
+With Harvest,Momentum 70%,Abundance,267,91.0,,63.7,,47.6,,56.9,,33.7,
+No Harvest,Defensive,All,618,40.6,29-52,40.6,29-52,32.2,23-41,40.6,30-52,6.6,3-11
+No Harvest,Defensive,Recession,100,24.0,,24.0,,57.0,,24.0,,1.0,
+No Harvest,Defensive,Normal,251,45.4,,45.4,,27.1,,45.4,,4.4,
+No Harvest,Defensive,Abundance,267,42.3,,42.3,,27.7,,42.3,,10.9,
+No Harvest,Momentum 70%,All,618,46.1,36-57,49.2,38-60,40.9,31-50,46.1,36-56,15.9,10-23
+No Harvest,Momentum 70%,Recession,100,24.0,,24.0,,57.0,,24.0,,1.0,
+No Harvest,Momentum 70%,Normal,251,45.4,,45.4,,27.1,,45.4,,4.4,
+No Harvest,Momentum 70%,Abundance,267,55.1,,62.2,,47.9,,55.1,,32.2,

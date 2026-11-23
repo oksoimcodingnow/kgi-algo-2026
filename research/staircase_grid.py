@@ -157,7 +157,7 @@ def run(market, ws, core, broad, shape, size, exit_style):
         exposures.append(equity / navs[-1])
 
     bench = market.index.iloc[ws : ws + mc.DAYS]
-    path = np.r_[bench["Open"].iat[0], bench["Close"].to_numpy(dtype=float)]
+    path = bench["Close"].to_numpy(dtype=float)  # KGI measures SET50 from the first day's close
     ret = 100 * (navs[-1] / INITIAL - 1)
     bench_ret = 100 * (path[-1] / path[0] - 1)
     drawdown, bench_dd = 100 * max_dd(np.array(navs)), 100 * max_dd(path)

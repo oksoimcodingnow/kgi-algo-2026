@@ -3,12 +3,44 @@
 **Start here.** This page says where we are and what to do next, in plain language.
 Details live in `STATE.md`. Competition rules live in `RULES.md`.
 
-Last updated: 22 Nov 2026
+Last updated: 24 Nov 2026
+
+## Handoff: read this first (24 Nov)
+
+Protocol is away for a while. All the latest work is on the branch `research/practice-bot`. It has **not** been
+merged into `main`, so run `git fetch` and `git switch research/practice-bot` to see it.
+
+**The short version**
+- **Best plan so far:** Defensive, which holds every liquid SET50 stock equally with 60% of the money, plus Harvest.
+  Use Momentum 70% only if SET50 rose more than 5% over the 63 trading days before the start.
+- **It should qualify, but it will not win as it stands.** On the real MU/CU/TU dates (2-23 Nov) it lost 1.86%
+  while SET50 lost 2.99%. That is about 16th to 23rd of 35-38 qualifying teams, with no prize.
+- **It depends on KGI's answer.** Harvest closes only winning trades. Without it, the plan fails the average-profit
+  rule. KGI has not said whether this is allowed (question 9 in `ASK_KGI.md`).
+- **The missing piece is return.** On the current board, the top teams are at about 0% or better in a falling market.
+  Defensive is a way to qualify. We still need something that adds about 2 points.
+
+**What failed, so do not repeat it:** rebound bets, removing the 10 highest-beta stocks, a high-beta Attack,
+sector momentum, correlation-group momentum, and Momentum at 90%. Details are under Latest updates.
+
+**What the team needs next**
+1. Register both members on KGI's Competition tab by **16 Dec**. We have not confirmed this is done.
+2. Confirm the strategy test date with KGI. It is probably 9-10 Dec.
+3. Watch for KGI's reply on Harvest, AI tools and outside data. It goes to Protocol, so ask them if you need it.
+4. Find KGI's data after 6 Nov. We need it to test the plan properly in TradeSim.
+5. Research a way to add return in a falling market. Write the rules and pass marks **before** each run.
+
+**Limits on these results**
+- The 2-23 Nov test used public daily prices and an estimated SET50 path, not KGI's tick simulator.
+  Its input prices are not in the repo, so `research/nov_contest.py` needs them downloaded again to re-run.
+- KGI's board said SET50 was down 1.94% when the real 23 Nov close was down 2.99%, so the board's data date is unclear.
+- `tradesim/strategy/Practice_bot.py` is **practice only**. Do not submit it or put it in KGI's official repo.
+- No outside data in a submission, and no submission strategy until KGI answers on AI tools.
 
 ## Where we are
 
-**We do not have a strategy ready to submit.** Harvest with retries is the first to pass every KGI rule in
-TradeSim, but only on one practice month, it still lost money, and KGI may not allow it.
+**We do not have a strategy ready to submit.** Defensive + Harvest is our best candidate. It qualified on the real
+November dates in a daily-price test, but it lost money, would not win a prize, and KGI may not allow Harvest.
 
 The hardest rule is **average profit per closed trade must be above 0**. Holding good stocks does not
 pass it when the market falls, because selling at the end locks in losses.
@@ -78,10 +110,76 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 | Star Portfolio v1 | Failed its gates | Better median than a basket, but qualified too rarely and beat SET50 under half the time |
 | Breakout Rule v1 | Failed its gates | Lost a little less, but fired too rarely to reach enough profitable closed trades |
 | Open interest | Not tested | Exists only for TFEX futures, and we do not know if outside data is allowed |
+| Rebound bets, basket without top 10 beta, high-beta Attack | Failed | Did not pass the rules we set before testing |
+| Sector momentum, correlation-group momentum | Failed | The signal did not hold up across earlier and later data |
+| Momentum 70% after a rising market | **Passed history with Harvest, lost in November** | Lost 4.28% on 2-23 Nov. Our rule would not have used it then |
+| **Defensive + Harvest** | **Best candidate, not a winner** | Lost 1.86% vs SET50's 2.99% on 2-23 Nov and qualified. Fails without Harvest |
 
 ## Latest updates
 
 Newest first. Keep each entry to a few short lines.
+
+### 23 Nov 2026: Our plan on the real MU/CU/TU dates (Protocol)
+- **Did:** ran our frozen plans from 2 to 23 Nov, choosing stocks from the 30 Oct close. This uses public daily prices, not KGI's tick simulator, and an estimated SET50 path after 6 Nov.
+- **Found:** the market read Normal, so our rule chose Defensive. With Harvest it lost 1.86% against SET50's 2.99%, with a 1.99% drawdown, and it qualified. Without Harvest it failed. Momentum 70% lost 4.28%. Against the live board, Defensive ranks about 16th to 23rd by return, and would win no prize today: Best Alpha needs a return of at least 0, and its Calmar ranks about 28th.
+- **Next:** keep Defensive as the way to qualify, and look for extra return. KGI's board shows SET50 at −1.94%, which does not match the 23 Nov close, so its data date needs checking.
+- **Where:** `research/nov_contest.py`, `research/nov_contest_days.csv`. Outside prices were used for this check only and must not go into a submission.
+
+### 23 Nov 2026: How MU, CU and TU teams are doing (Protocol)
+- **Did:** read KGI's live ranking at 20:51 on 23 Nov, mid-contest, for 143 teams. SET50 is down 1.94% since the first close.
+- **Found:** only 40 teams currently meet the four rules we can check (exposure, 5+ trades, positive payoff, 5+ stocks), and only 4 of those have made money, all in CU. The best is +0.61% with a 1.28% drawdown. Our Defensive plan would likely qualify but land mid-table, around 22nd of 41 in a similar market. To reach the top 5 here, a team needs about 0% or better.
+- **Next:** Defensive is a safe way to qualify, not a way to win. We need a source of return that can stay near 0% or above in a falling market. 28 of the 40 teams have a 100% win rate, so closing only winners looks common, but KGI still has not confirmed it is allowed.
+- **Where:** KGI competition page, ranking section. KGI's drawdown limit needs SET50's drawdown, which the page does not show.
+
+### 23 Nov 2026: Momentum 70% in TradeSim (Protocol)
+- **Did:** added the plan to the practice bot and ran it on 9-30 Sep. The market had been rising, so the bot chose Momentum 70% by itself.
+- **Found:** the bot works and qualified with Harvest, but SET50 then fell. It lost 4.39% with a 4.39% drawdown, against SET50's −4.10%. Defensive lost only 2.79% in the same month. Without Harvest it failed the average-profit rule.
+- **Success rates over 618 past contests, with Harvest:** qualifies 96.0%, makes money 51.5%, beats SET50 43.4%, could win Best Alpha 17.5%.
+- **Next:** test on data after 6 Nov before trusting it. Wait for KGI's answer on Harvest.
+- **Where:** `research/momentum_check.py`, `research/momentum_rates.py`, `tradesim/strategy/Practice_bot.py`. Practice only.
+
+### 23 Nov 2026: Momentum at 70%, sector and correlation groups (Protocol)
+- **Did:** tested momentum Attack with 70% invested, used only after a rising market. Also tested whether strong sectors, or groups of stocks that move together, keep leading for the next 20 days.
+- **Found:** momentum at 70% is the first Attack to pass our test with Harvest: it qualifies 96.0% of contests, has a 17.5% Best Alpha chance (Defensive: 9.6%), and a median of +0.08%. Without Harvest it fails. Sector and correlation groups both failed, so we cannot use them to see what leads next.
+- **Next:** run this plan through TradeSim, then test it on data after 6 Nov. We picked 70% after 90% failed, so this is a lead and not proof. The latest market reading is Recession, so the plan would run Defensive for now.
+- **Where:** `research/momentum_70.py`, `research/sector_momentum.py`, `research/corr_group_momentum.py`. Research only.
+
+### 23 Nov 2026: High-beta Attack after a rising market (Protocol)
+- **Did:** used the 10 highest-beta stocks at about 72% invested, only after SET50 rose over 5% in 63 days, and stayed Defensive otherwise. Compared it with the momentum Attack in the same contests.
+- **Found:** it failed. After a rising market it qualified only 58.4% of the time, because these stocks swing more than SET50 even with less money in them. Momentum did better there: 70.8% qualified, 32.2% Best Alpha chance, median +1.21%.
+- **Next:** high beta is not our Attack. Momentum after a rising market is the best Attack lead, but it still breaks the drawdown limit too often. Defensive stays the main plan.
+- **Where:** `research/high_beta_attack.py`, `research/high_beta_attack_contests.csv`. Research only.
+
+### 23 Nov 2026: Basket without the 10 highest-beta stocks (Protocol)
+- **Did:** tested the 60% Defensive basket with its 10 highest-beta stocks removed, over all 618 past contests.
+- **Found:** it failed our test. In Recession the typical loss was smaller (−1.89% vs −2.24%), but only because a few downturns improved: it did worse in 7 of 10, and finished at 0 or better less often (16 vs 26 of 100). Over all contests the median was slightly worse (−0.44% vs −0.33%).
+- **Next:** keep the full Defensive basket. Stop adding rules until KGI answers and we can test on data after 6 Nov.
+- **Where:** `research/low_beta_basket.py`, `research/low_beta_basket_contests.csv`. Research only.
+
+### 23 Nov 2026: Rebound bets inside a Recession (Protocol)
+- **Did:** kept the Defensive base and added small bets on high-beta stocks when SET50 showed a bounce. Tested 3 bounce signals over 100 past Recession contests.
+- **Found:** all 3 failed. Each improved fewer than half of the 10 separate downturns, and the signals fired only 2 to 6 times in 109 Recession days, too few to trust. The small gains may come from leaving the 10 highest-beta stocks out of the base, not from the bounce signal.
+- **Next:** do not use rebound bets. Test "Defensive without the 10 highest-beta stocks" on its own later, on data after 6 Nov.
+- **Where:** `research/rebound_test.py`, `research/rebound_contests.csv`. Research only.
+
+### 23 Nov 2026: Defensive and Attack versions (Protocol)
+- **Did:** tested two versions over 618 past contests. Defensive holds every liquid stock at 60%. Attack holds the 10 strongest momentum stocks at 90%. Two-mode picks Defensive after a falling market and Attack otherwise.
+- **Found:** Two-mode failed our test. It has about twice the chance of Best Alpha (18.6% vs 9.6%), but qualifies only 80.6% of the time vs 99.4%, because Attack often falls too far. Attack looked best after a rising market, but still qualified only 70.8% there.
+- **Correction:** the "60% basket" in earlier results used 75% outside Recession. A true 60% basket with Harvest qualifies 99.4%, beats SET50 38.0%, and has a 9.6% Best Alpha chance.
+- **Next:** keep Defensive as the main plan. Do not use Attack yet.
+- **Where:** `research/two_mode.py`, `research/two_mode_contests.csv`. Research only.
+
+### 23 Nov 2026: 60% basket in TradeSim and KGI's drawdown rule (Protocol)
+- **Did:** ran the 60% broad basket with Harvest through TradeSim, and corrected our daily tests to measure SET50 from its first close, as KGI does.
+- **Found:** it qualified on 9-30 Sep at −2.79% with a 2.79% drawdown, while SET50 lost 4.10%. The correction barely changed the older results: the basket with Harvest still qualifies about 98% of past contests, and 100 of 100 Recession starts.
+- **Next:** wait for KGI's answer on Harvest, then test this plan on data after 6 Nov.
+- **Where:** `research/basket_check.py`, `tradesim/strategy/Practice_bot.py`. Practice only.
+
+### 23 Nov 2026: Practice bot and risk simulator (Protocol)
+- **Did:** built a practice bot that rebuilds its plan each day, and a simulator that estimates contest risk.
+- **Found:** the bot works mechanically: KGI's code rules, exact restart match, exposure, core safety and speed all passed. Its strategy failed on 9-30 Sep. Two losing breakout bets were split by partial fills into 23 losing trades, which outweighed 19 winning Harvest trades.
+- **Next:** test the bot without breakout bets, or find a way to stop one bet becoming many small trades.
+- **Where:** `tradesim/strategy/Practice_bot.py`, `research/bot_check.py`, `research/risk_sim.py`. Practice only.
 
 ### 22 Nov 2026: Balance sheet vs price (Protocol)
 - **Did:** tried to get company financials for all SET50 stocks.

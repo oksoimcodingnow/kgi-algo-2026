@@ -82,6 +82,7 @@ def main():
     parser.add_argument("strategy", help="file name in tradesim/strategy, without .py")
     parser.add_argument("--start", help="first day, YYYY-MM-DD")
     parser.add_argument("--end", help="last day, YYYY-MM-DD")
+    parser.add_argument("--keep", action="store_true", help="continue from the saved portfolio (restart test)")
     args = parser.parse_args()
 
     os.chdir(WORKSPACE)
@@ -95,7 +96,8 @@ def main():
     if not days:
         sys.exit("No tick files in that date range.")
 
-    shutil.rmtree(Path("result") / TEAM, ignore_errors=True)
+    if not args.keep:
+        shutil.rmtree(Path("result") / TEAM, ignore_errors=True)
     rows, info = [], None
     for day in days:
         started = time.time()

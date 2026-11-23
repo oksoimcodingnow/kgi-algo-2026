@@ -1,0 +1,97 @@
+Date,Version,Exit,ret,set50,dd,exposure,trades,dd_ok,payoff_ok,qualifies,beat,alpha,case
+2026-11-02,Defensive,A,-0.5316,0.0,0.5316,57.5118,2,False,True,False,False,False,Base
+2026-11-02,Defensive,B,-0.8164,0.0,0.8164,0.0,43,False,False,False,False,False,Base
+2026-11-02,Momentum 70%,A,-0.4493,0.0,0.4493,62.5762,4,False,True,False,False,False,Base
+2026-11-02,Momentum 70%,B,-0.761,0.0,0.761,0.0,10,False,False,False,False,False,Base
+2026-11-02,Our rule,A,-0.5316,0.0,0.5316,57.5118,2,False,True,False,False,False,Base
+2026-11-02,Our rule,B,-0.8164,0.0,0.8164,0.0,43,False,False,False,False,False,Base
+2026-11-03,Defensive,A,-0.891,-0.8633,0.891,57.6243,3,True,True,False,False,False,Base
+2026-11-03,Defensive,B,-1.1772,-0.8633,1.1772,29.1217,43,True,False,False,False,False,Base
+2026-11-03,Momentum 70%,A,-1.3088,-0.8633,1.3088,65.1288,5,False,True,False,False,False,Base
+2026-11-03,Momentum 70%,B,-1.5848,-0.8633,1.5848,34.8484,10,False,False,False,False,False,Base
+2026-11-03,Our rule,A,-0.891,-0.8633,0.891,57.6243,3,True,True,False,False,False,Base
+2026-11-03,Our rule,B,-1.1772,-0.8633,1.1772,29.1217,43,True,False,False,False,False,Base
+2026-11-04,Defensive,A,-0.34,-0.3437,0.891,57.7383,4,True,True,False,True,False,Base
+2026-11-04,Defensive,B,-0.6206,-0.3437,0.8955,38.7781,43,True,False,False,False,False,Base
+2026-11-04,Momentum 70%,A,-0.7954,-0.3437,1.3088,65.4486,7,False,True,False,False,False,Base
+2026-11-04,Momentum 70%,B,-1.0159,-0.3437,1.2706,46.38,10,True,False,False,False,False,Base
+2026-11-04,Our rule,A,-0.34,-0.3437,0.891,57.7383,4,True,True,False,True,False,Base
+2026-11-04,Our rule,B,-0.6206,-0.3437,0.8955,38.7781,43,True,False,False,False,False,Base
+2026-11-05,Defensive,A,-0.3037,-0.5019,0.891,57.5326,8,True,True,True,True,False,Base
+2026-11-05,Defensive,B,-0.5534,-0.5019,0.8955,43.6647,43,True,False,False,False,False,Base
+2026-11-05,Momentum 70%,A,-1.9832,-0.5019,1.9832,65.5042,9,False,True,False,False,False,Base
+2026-11-05,Momentum 70%,B,-2.1824,-0.5019,2.1824,52.1897,10,False,False,False,False,False,Base
+2026-11-05,Our rule,A,-0.3037,-0.5019,0.891,57.5326,8,True,True,True,True,False,Base
+2026-11-05,Our rule,B,-0.5534,-0.5019,0.8955,43.6647,43,True,False,False,False,False,Base
+2026-11-06,Defensive,A,-1.2967,-2.5537,1.2967,57.3953,11,True,True,True,True,False,Base
+2026-11-06,Defensive,B,-1.5447,-2.5537,1.5447,46.6028,43,True,False,False,True,False,Base
+2026-11-06,Momentum 70%,A,-3.1768,-2.5537,3.1768,65.8174,10,True,True,True,False,False,Base
+2026-11-06,Momentum 70%,B,-3.361,-2.5537,3.361,55.6043,10,True,False,False,False,False,Base
+2026-11-06,Our rule,A,-1.2967,-2.5537,1.2967,57.3953,11,True,True,True,True,False,Base
+2026-11-06,Our rule,B,-1.5447,-2.5537,1.5447,46.6028,43,True,False,False,True,False,Base
+2026-11-09,Defensive,A,-1.2193,-2.3535,1.2967,57.3147,14,True,True,True,True,False,Base
+2026-11-09,Defensive,B,-1.4476,-2.3535,1.4476,48.4916,43,True,False,False,True,False,Base
+2026-11-09,Momentum 70%,A,-2.9556,-2.3535,3.1768,66.0447,11,True,True,True,False,False,Base
+2026-11-09,Momentum 70%,B,-3.0951,-2.3535,3.0951,57.8173,10,True,False,False,False,False,Base
+2026-11-09,Our rule,A,-1.2193,-2.3535,1.2967,57.3147,14,True,True,True,True,False,Base
+2026-11-09,Our rule,B,-1.4476,-2.3535,1.4476,48.4916,43,True,False,False,True,False,Base
+2026-11-10,Defensive,A,-0.5189,-1.4707,1.2967,57.3056,17,True,True,True,True,False,Base
+2026-11-10,Defensive,B,-0.719,-1.4707,1.2621,49.8466,43,True,False,False,True,False,Base
+2026-11-10,Momentum 70%,A,-2.3773,-1.4707,3.1768,65.9811,13,True,True,True,False,False,Base
+2026-11-10,Momentum 70%,B,-2.4268,-1.4707,3.0498,59.4103,10,True,False,False,False,False,Base
+2026-11-10,Our rule,A,-0.5189,-1.4707,1.2967,57.3056,17,True,True,True,True,False,Base
+2026-11-10,Our rule,B,-0.719,-1.4707,1.2621,49.8466,43,True,False,False,True,False,Base
+2026-11-11,Defensive,A,-0.3761,-1.1728,1.2967,57.3018,20,True,True,True,True,False,Base
+2026-11-11,Defensive,B,-0.5698,-1.1728,1.2621,50.9014,43,True,False,False,True,False,Base
+2026-11-11,Momentum 70%,A,-1.887,-1.1728,3.1768,66.1806,14,True,True,True,False,False,Base
+2026-11-11,Momentum 70%,B,-1.9129,-1.1728,3.0498,60.6315,10,True,False,False,False,False,Base
+2026-11-11,Our rule,A,-0.3761,-1.1728,1.2967,57.3018,20,True,True,True,True,False,Base
+2026-11-11,Our rule,B,-0.5698,-1.1728,1.2621,50.9014,43,True,False,False,True,False,Base
+2026-11-12,Defensive,A,-0.3648,-0.9726,1.2967,57.4256,20,True,True,True,True,False,Base
+2026-11-12,Defensive,B,-0.5473,-0.9726,1.2621,51.7287,43,True,False,False,True,False,Base
+2026-11-12,Momentum 70%,A,-2.1424,-0.9726,3.1768,65.9239,17,True,True,True,False,False,Base
+2026-11-12,Momentum 70%,B,-2.1685,-0.9726,3.0498,61.5993,10,True,False,False,False,False,Base
+2026-11-12,Our rule,A,-0.3648,-0.9726,1.2967,57.4256,20,True,True,True,True,False,Base
+2026-11-12,Our rule,B,-0.5473,-0.9726,1.2621,51.7287,43,True,False,False,True,False,Base
+2026-11-13,Defensive,A,-0.0572,-0.3818,1.2967,57.5375,20,True,True,True,True,False,Base
+2026-11-13,Defensive,B,-0.2403,-0.3818,1.2621,52.3915,43,True,False,False,True,False,Base
+2026-11-13,Momentum 70%,A,-1.2311,-0.3818,3.1768,65.9425,19,True,True,True,False,False,Base
+2026-11-13,Momentum 70%,B,-1.2344,-0.3818,3.0498,62.3655,10,True,False,False,False,False,Base
+2026-11-13,Our rule,A,-0.0572,-0.3818,1.2967,57.5375,20,True,True,True,True,False,Base
+2026-11-13,Our rule,B,-0.2403,-0.3818,1.2621,52.3915,43,True,False,False,True,False,Base
+2026-11-16,Defensive,A,-0.165,-0.3769,1.2967,57.625,20,True,True,True,True,False,Base
+2026-11-16,Defensive,B,-0.3479,-0.3769,1.2621,52.9455,43,True,False,False,True,False,Base
+2026-11-16,Momentum 70%,A,-2.0854,-0.3769,3.1768,66.0863,20,True,True,True,False,False,Base
+2026-11-16,Momentum 70%,B,-2.2751,-0.3769,3.0498,63.0188,10,True,False,False,False,False,Base
+2026-11-16,Our rule,A,-0.165,-0.3769,1.2967,57.625,20,True,True,True,True,False,Base
+2026-11-16,Our rule,B,-0.3479,-0.3769,1.2621,52.9455,43,True,False,False,True,False,Base
+2026-11-17,Defensive,A,-0.9897,-1.8379,1.2967,57.669,20,True,True,True,True,False,Base
+2026-11-17,Defensive,B,-1.1746,-1.8379,1.2621,53.4033,43,True,False,False,True,False,Base
+2026-11-17,Momentum 70%,A,-2.7408,-1.8379,3.1768,66.3365,20,True,True,True,False,False,Base
+2026-11-17,Momentum 70%,B,-2.9645,-1.8379,3.0498,63.5362,10,True,False,False,False,False,Base
+2026-11-17,Our rule,A,-0.9897,-1.8379,1.2967,57.669,20,True,True,True,True,False,Base
+2026-11-17,Our rule,B,-1.1746,-1.8379,1.2621,53.4033,43,True,False,False,True,False,Base
+2026-11-18,Defensive,A,-1.2942,-2.126,1.2967,57.6964,20,True,True,True,True,False,Base
+2026-11-18,Defensive,B,-1.4751,-2.126,1.519,53.7642,43,True,False,False,True,False,Base
+2026-11-18,Momentum 70%,A,-3.5106,-2.126,3.5106,66.5293,20,True,True,True,False,False,Base
+2026-11-18,Momentum 70%,B,-3.7161,-2.126,3.7161,63.9577,10,True,False,False,False,False,Base
+2026-11-18,Our rule,A,-1.2942,-2.126,1.2967,57.6964,20,True,True,True,True,False,Base
+2026-11-18,Our rule,B,-1.4751,-2.126,1.519,53.7642,43,True,False,False,True,False,Base
+2026-11-19,Defensive,A,-1.2605,-2.0234,1.2967,57.7209,20,True,True,True,True,False,Base
+2026-11-19,Defensive,B,-1.4415,-2.0234,1.4855,54.0642,43,True,False,False,True,False,Base
+2026-11-19,Momentum 70%,A,-3.61,-2.0234,3.61,66.6923,20,True,True,True,False,False,Base
+2026-11-19,Momentum 70%,B,-3.8154,-2.0234,3.8154,64.3013,10,True,False,False,False,False,Base
+2026-11-19,Our rule,A,-1.2605,-2.0234,1.2967,57.7209,20,True,True,True,True,False,Base
+2026-11-19,Our rule,B,-1.4415,-2.0234,1.4855,54.0642,43,True,False,False,True,False,Base
+2026-11-20,Defensive,A,-1.9913,-3.4843,1.9913,57.7213,20,True,True,True,True,False,Bear
+2026-11-20,Defensive,B,-2.171,-3.4843,2.2147,54.3252,43,True,False,False,True,False,Bear
+2026-11-20,Momentum 70%,A,-4.9718,-3.4843,4.9718,66.8038,20,True,True,True,False,False,Bear
+2026-11-20,Momentum 70%,B,-5.1749,-3.4843,5.1749,64.5969,10,True,False,False,False,False,Bear
+2026-11-20,Our rule,A,-1.9913,-3.4843,1.9913,57.7213,20,True,True,True,True,False,Bear
+2026-11-20,Our rule,B,-2.171,-3.4843,2.2147,54.3252,43,True,False,False,True,False,Bear
+2026-11-23,Defensive,A,-1.8552,-2.9912,1.9913,57.7252,20,True,True,True,True,False,Base
+2026-11-23,Defensive,B,-2.0399,-2.9912,2.0835,54.5341,43,True,False,False,True,False,Base
+2026-11-23,Momentum 70%,A,-4.2776,-2.9912,4.9718,66.9156,20,True,True,True,False,False,Base
+2026-11-23,Momentum 70%,B,-4.4818,-2.9912,4.8667,64.8276,10,True,False,False,False,False,Base
+2026-11-23,Our rule,A,-1.8552,-2.9912,1.9913,57.7252,20,True,True,True,True,False,Base
+2026-11-23,Our rule,B,-2.0399,-2.9912,2.0835,54.5341,43,True,False,False,True,False,Base

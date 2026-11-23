@@ -115,7 +115,7 @@ def run(market, signals, ratio, low, ws, steps, version):
 
     log.extend({"Symbol": s, "Buy": trade["date"], "Sell": None, "Shares": trade["shares"]} for s, trade in sleeve_open.items())
     bench = market.index.iloc[ws : ws + steps]
-    path = np.r_[bench["Open"].iat[0], bench["Close"].to_numpy(dtype=float)]
+    path = bench["Close"].to_numpy(dtype=float)  # KGI measures SET50 from the first day's close
     ret, bench_ret = 100 * (navs[-1] / INITIAL - 1), 100 * (path[-1] / path[0] - 1)
     drawdown, bench_dd = 100 * max_dd(np.array(navs)), 100 * max_dd(path)
     exposure = 100 * float(np.mean(exposures))

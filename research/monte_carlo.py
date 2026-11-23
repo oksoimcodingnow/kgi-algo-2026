@@ -96,7 +96,7 @@ def play(frames, dates, names, sleeve, bench_open, bench_closes, costs):
     picked = {name: frames[name] for name in names}
     with_harvest = harvest.simulate(dates, picked, names, sleeve)
     plain = harvest.simulate(dates, picked, names, set())
-    path = [bench_open, *bench_closes]
+    path = list(bench_closes)  # KGI measures SET50 return and drawdown from the first day's close
     bench_ret, bench_dd = 100 * (path[-1] / path[0] - 1), harvest.drawdown(path)
     h = {"ret": with_harvest["return_pct"], "dd": with_harvest["drawdown_pct"], "exposure": with_harvest["exposure_pct"],
          "closed": with_harvest["closed"], "payoff": with_harvest["mean_payoff_thb"] or 0.0}

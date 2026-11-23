@@ -1,0 +1,365 @@
+{
+ "Two-mode + Harvest": {
+  "table": [
+   {
+    "Date": "2026-09-09",
+    "NAV": 9988412.38,
+    "Return": -0.1159,
+    "Bench": 0.0,
+    "DD": 0.12,
+    "Trips": 1,
+    "Exposure": 0.693,
+    "Sec": 24.0
+   },
+   {
+    "Date": "2026-09-10",
+    "NAV": 9935769.72,
+    "Return": -0.6423,
+    "Bench": -0.1163,
+    "DD": 0.64,
+    "Trips": 2,
+    "Exposure": 0.6927,
+    "Sec": 19.7
+   },
+   {
+    "Date": "2026-09-11",
+    "NAV": 9896389.03,
+    "Return": -1.0361,
+    "Bench": -0.782,
+    "DD": 1.04,
+    "Trips": 3,
+    "Exposure": 0.6921,
+    "Sec": 19.3
+   },
+   {
+    "Date": "2026-09-14",
+    "NAV": 9865678.21,
+    "Return": -1.3432,
+    "Bench": -1.1717,
+    "DD": 1.34,
+    "Trips": 4,
+    "Exposure": 0.6918,
+    "Sec": 18.5
+   },
+   {
+    "Date": "2026-09-15",
+    "NAV": 9909198.13,
+    "Return": -0.908,
+    "Bench": -1.2557,
+    "DD": 1.34,
+    "Trips": 5,
+    "Exposure": 0.692,
+    "Sec": 20.6
+   },
+   {
+    "Date": "2026-09-16",
+    "NAV": 9821448.24,
+    "Return": -1.7855,
+    "Bench": -2.3729,
+    "DD": 1.79,
+    "Trips": 7,
+    "Exposure": 0.6913,
+    "Sec": 21.1
+   },
+   {
+    "Date": "2026-09-17",
+    "NAV": 9911837.71,
+    "Return": -0.8816,
+    "Bench": -1.2271,
+    "DD": 1.79,
+    "Trips": 8,
+    "Exposure": 0.6915,
+    "Sec": 17.7
+   },
+   {
+    "Date": "2026-09-18",
+    "NAV": 9972880.1,
+    "Return": -0.2712,
+    "Bench": -1.228,
+    "DD": 1.79,
+    "Trips": 10,
+    "Exposure": 0.6915,
+    "Sec": 17.4
+   },
+   {
+    "Date": "2026-09-21",
+    "NAV": 9990872.02,
+    "Return": -0.0913,
+    "Bench": -0.4986,
+    "DD": 1.79,
+    "Trips": 14,
+    "Exposure": 0.6912,
+    "Sec": 19.1
+   },
+   {
+    "Date": "2026-09-22",
+    "NAV": 9958795.42,
+    "Return": -0.412,
+    "Bench": -0.2271,
+    "DD": 1.79,
+    "Trips": 17,
+    "Exposure": 0.6907,
+    "Sec": 19.5
+   },
+   {
+    "Date": "2026-09-23",
+    "NAV": 9998383.85,
+    "Return": -0.0162,
+    "Bench": -0.0415,
+    "DD": 1.79,
+    "Trips": 18,
+    "Exposure": 0.691,
+    "Sec": 19.3
+   },
+   {
+    "Date": "2026-09-24",
+    "NAV": 9959053.46,
+    "Return": -0.4095,
+    "Bench": -0.5263,
+    "DD": 1.79,
+    "Trips": 19,
+    "Exposure": 0.6909,
+    "Sec": 21.0
+   },
+   {
+    "Date": "2026-09-25",
+    "NAV": 9894245.99,
+    "Return": -1.0575,
+    "Bench": -0.5771,
+    "DD": 1.79,
+    "Trips": 20,
+    "Exposure": 0.6897,
+    "Sec": 16.5
+   },
+   {
+    "Date": "2026-09-28",
+    "NAV": 9860663.68,
+    "Return": -1.3934,
+    "Bench": -0.7691,
+    "DD": 1.79,
+    "Trips": 20,
+    "Exposure": 0.6899,
+    "Sec": 16.6
+   },
+   {
+    "Date": "2026-09-29",
+    "NAV": 9764688.68,
+    "Return": -2.3531,
+    "Bench": -1.625,
+    "DD": 2.35,
+    "Trips": 20,
+    "Exposure": 0.6898,
+    "Sec": 24.7
+   },
+   {
+    "Date": "2026-09-30",
+    "NAV": 9560803.68,
+    "Return": -4.392,
+    "Bench": -4.0995,
+    "DD": 4.39,
+    "Trips": 20,
+    "Exposure": 0.6893,
+    "Sec": 34.5
+   }
+  ],
+  "summary": "Excess return -0.2925%  Calmar -1.000  Win rate 100.0%\n\nQualification:\n  PASS  Max DD 4.39% < 1.5 x benchmark DD (6.15%)\n  PASS  Round trips 20 >= 5\n  PASS  Average exposure 68.9% >= 50%\n  PASS  Expected payoff 713.15 baht > 0\n  PASS  Securities traded 10 >= 5\nQUALIFIES\n"
+ },
+ "plan": {
+  "mode": "Abundance",
+  "core": [
+   "BCP",
+   "BEM",
+   "CPF",
+   "CRC",
+   "KKP",
+   "KTC",
+   "RATCH",
+   "SCGP",
+   "TCAP",
+   "TOP"
+  ],
+  "sleeve": [
+   "BEM",
+   "CPF",
+   "CRC",
+   "KTC",
+   "RATCH",
+   "SCGP",
+   "TCAP",
+   "TOP"
+  ],
+  "bad": [],
+  "lots": {
+   "closed": 20,
+   "wins": 20,
+   "total": 14262.93,
+   "median_shares": 250.0
+  }
+ },
+ "Two-mode, sold last day": {
+  "table": [
+   {
+    "Date": "2026-09-09",
+    "NAV": 9990302.3,
+    "Return": -0.097,
+    "Bench": 0.0,
+    "DD": 0.1,
+    "Trips": 0,
+    "Exposure": 0.6954,
+    "Sec": 22.4
+   },
+   {
+    "Date": "2026-09-10",
+    "NAV": 9937252.3,
+    "Return": -0.6275,
+    "Bench": -0.1163,
+    "DD": 0.63,
+    "Trips": 0,
+    "Exposure": 0.6946,
+    "Sec": 18.5
+   },
+   {
+    "Date": "2026-09-11",
+    "NAV": 9897677.3,
+    "Return": -1.0232,
+    "Bench": -0.782,
+    "DD": 1.02,
+    "Trips": 0,
+    "Exposure": 0.6939,
+    "Sec": 17.8
+   },
+   {
+    "Date": "2026-09-14",
+    "NAV": 9866957.3,
+    "Return": -1.3304,
+    "Bench": -1.1717,
+    "DD": 1.33,
+    "Trips": 0,
+    "Exposure": 0.6933,
+    "Sec": 17.0
+   },
+   {
+    "Date": "2026-09-15",
+    "NAV": 9910517.3,
+    "Return": -0.8948,
+    "Bench": -1.2557,
+    "DD": 1.33,
+    "Trips": 0,
+    "Exposure": 0.6933,
+    "Sec": 17.4
+   },
+   {
+    "Date": "2026-09-16",
+    "NAV": 9822887.3,
+    "Return": -1.7711,
+    "Bench": -2.3729,
+    "DD": 1.77,
+    "Trips": 0,
+    "Exposure": 0.6928,
+    "Sec": 17.6
+   },
+   {
+    "Date": "2026-09-17",
+    "NAV": 9913707.3,
+    "Return": -0.8629,
+    "Bench": -1.2271,
+    "DD": 1.77,
+    "Trips": 0,
+    "Exposure": 0.6928,
+    "Sec": 14.9
+   },
+   {
+    "Date": "2026-09-18",
+    "NAV": 9975342.3,
+    "Return": -0.2466,
+    "Bench": -1.228,
+    "DD": 1.77,
+    "Trips": 0,
+    "Exposure": 0.6931,
+    "Sec": 15.1
+   },
+   {
+    "Date": "2026-09-21",
+    "NAV": 9993617.3,
+    "Return": -0.0638,
+    "Bench": -0.4986,
+    "DD": 1.77,
+    "Trips": 0,
+    "Exposure": 0.6933,
+    "Sec": 15.6
+   },
+   {
+    "Date": "2026-09-22",
+    "NAV": 9962302.3,
+    "Return": -0.377,
+    "Bench": -0.2271,
+    "DD": 1.77,
+    "Trips": 0,
+    "Exposure": 0.6935,
+    "Sec": 16.0
+   },
+   {
+    "Date": "2026-09-23",
+    "NAV": 10002872.3,
+    "Return": 0.0287,
+    "Bench": -0.0415,
+    "DD": 1.77,
+    "Trips": 0,
+    "Exposure": 0.6937,
+    "Sec": 15.3
+   },
+   {
+    "Date": "2026-09-24",
+    "NAV": 9963757.3,
+    "Return": -0.3624,
+    "Bench": -0.5263,
+    "DD": 1.77,
+    "Trips": 0,
+    "Exposure": 0.6938,
+    "Sec": 16.5
+   },
+   {
+    "Date": "2026-09-25",
+    "NAV": 9894682.3,
+    "Return": -1.0532,
+    "Bench": -0.5771,
+    "DD": 1.77,
+    "Trips": 0,
+    "Exposure": 0.6937,
+    "Sec": 13.2
+   },
+   {
+    "Date": "2026-09-28",
+    "NAV": 9862902.3,
+    "Return": -1.371,
+    "Bench": -0.7691,
+    "DD": 1.77,
+    "Trips": 0,
+    "Exposure": 0.6935,
+    "Sec": 12.7
+   },
+   {
+    "Date": "2026-09-29",
+    "NAV": 9766927.3,
+    "Return": -2.3307,
+    "Bench": -1.625,
+    "DD": 2.36,
+    "Trips": 0,
+    "Exposure": 0.6932,
+    "Sec": 18.8
+   },
+   {
+    "Date": "2026-09-30",
+    "NAV": 9545470.19,
+    "Return": -4.5453,
+    "Bench": -4.0995,
+    "DD": 4.57,
+    "Trips": 133,
+    "Exposure": 0.6498,
+    "Sec": 18.5
+   }
+  ],
+  "summary": "Excess return -0.4458%  Calmar -0.994  Win rate 21.8%\n\nQualification:\n  PASS  Max DD 4.57% < 1.5 x benchmark DD (6.15%)\n  PASS  Round trips 133 >= 5\n  PASS  Average exposure 65.0% >= 50%\n  FAIL  Expected payoff -3417.52 baht > 0\n  PASS  Securities traded 10 >= 5\nDOES NOT QUALIFY\n"
+ },
+ "restart_max_gap": 0.0
+}
