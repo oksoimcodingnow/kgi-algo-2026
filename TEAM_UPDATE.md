@@ -7,8 +7,7 @@ Last updated: 24 Nov 2026
 
 ## Handoff: read this first (24 Nov)
 
-Protocol is away for a while. All the latest work is on the branch `research/practice-bot`. It has **not** been
-merged into `main`, so run `git fetch` and `git switch research/practice-bot` to see it.
+Protocol is away for a while. All the latest work is now in `main`, so run `git switch main` and `git pull` to see it.
 
 **The short version**
 - **Best plan so far:** Defensive, which holds every liquid SET50 stock equally with 60% of the money, plus Harvest.
