@@ -20,7 +20,7 @@ Protocol is away for a while. All the latest work is now in `main`, so run `git 
   Defensive is a way to qualify. We still need something that adds about 2 points.
 
 **What failed, so do not repeat it:** rebound bets, removing the 10 highest-beta stocks, a high-beta Attack,
-sector momentum, correlation-group momentum, and Momentum at 90%. Details are under Latest updates.
+sector momentum, correlation-group momentum, market-adjusted momentum, and Momentum at 90%. Details are under Latest updates.
 
 **What the team needs next**
 1. Register both members on KGI's Competition tab by **16 Dec**. We have not confirmed this is done.
@@ -111,12 +111,19 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 | Open interest | Not tested | Exists only for TFEX futures, and we do not know if outside data is allowed |
 | Rebound bets, basket without top 10 beta, high-beta Attack | Failed | Did not pass the rules we set before testing |
 | Sector momentum, correlation-group momentum | Failed | The signal did not hold up across earlier and later data |
+| Market-adjusted momentum at 60% | Failed | Trailed Defensive from Oct 2025 and lost 3.66% on 2-23 Nov |
 | Momentum 70% after a rising market | **Passed history with Harvest, lost in November** | Lost 4.28% on 2-23 Nov. Our rule would not have used it then |
 | **Defensive + Harvest** | **Best candidate, not a winner** | Lost 1.86% vs SET50's 2.99% on 2-23 Nov and qualified. Fails without Harvest |
 
 ## Latest updates
 
 Newest first. Keep each entry to a few short lines.
+
+### 24 Nov 2026: Market-adjusted momentum (Protocol)
+- **Did:** tested the 10 stocks that most beat what their beta predicted, at 60% with Harvest, against Defensive over 618 past contests and on 2-23 Nov. The pass marks were written first.
+- **Found:** it **failed**. It improved the older period (median −0.62% vs −1.03%), but trailed Defensive from Oct 2025 (+0.44% vs +0.57%). On 2-23 Nov it lost 3.66% against Defensive's 1.86%. It picked the same 10 stocks as plain momentum, so the adjustment did not avoid November's losers.
+- **Next:** keep Defensive. Stop looking for better stock picks and test a small active trading slice of about 5-10% of the money.
+- **Where:** `research/residual_momentum.py`, `research/residual_momentum_contests.csv`.
 
 ### 23 Nov 2026: Our plan on the real MU/CU/TU dates (Protocol)
 - **Did:** ran our frozen plans from 2 to 23 Nov, choosing stocks from the 30 Oct close. This uses public daily prices, not KGI's tick simulator, and an estimated SET50 path after 6 Nov.
