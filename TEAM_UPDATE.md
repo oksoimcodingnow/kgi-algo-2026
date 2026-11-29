@@ -134,10 +134,14 @@ months, in both 2010-2017 and 2018-2025.
 - On KGI's September ticks, 8 lots gives the same result as 4: −2.19% (+1%) and −2.13% (+2%) against −2.14%.
   All qualify. A falling month leaves Harvest little to do, so this window cannot separate them.
 
-**Next:** If the team adds the falling-market low beta switch, consider 8 lots. The gain is small, about 1-3 points.
-Test it on a rising window in TradeSim first.
+**Then (same day): 8 lots also suits our submitted rule, so `Randomly_protocol.py` now uses 8 lots** (team repo
+only, not yet in KGI's official repo). Past prices, submitted rule, 4 lots -> 8 lots: December prize 5.2% -> 5.8%,
+qualify 95.5% -> 94.8%; all months prize 5.5% -> 6.6%, qualify 92.1% both. The pass mark was set first, and it passed.
+KGI's September ticks: −4.45% against −4.39% with 4 lots, 20 trips, qualifies. That is the same within noise.
 
-**Where:** `research/param_check.py`, `research/param_check_contests.csv`; candidate runs in
+**Next:** Push the 8-lot file to KGI's official repo once Protocol says OK, and check that KGI's test passes.
+
+**Where:** `research/param_check.py`, `research/param_check_contests.csv`, `research/sub_lots_check.py`; runs in
 `research/fast_harvest_runs/run_Candidate_lb8*.txt`.
 
 ### 29 Nov 2026: Why December, a drawdown brake, survivorship, and low beta in TradeSim (Protocol)
