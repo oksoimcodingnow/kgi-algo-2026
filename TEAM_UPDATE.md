@@ -119,6 +119,27 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 29 Nov 2026: Testing other settings: 8 smaller Harvest lots look a little better (Protocol)
+
+**Did:** Tried 28 other settings for Low beta 5 at 80% on past prices (2010-2025): the Harvest goal (0.5% to 3%),
+the number of lots per stock (2, 4, 8), the trade cap (10, 20, 40), 5 to 7 stocks, 70% to 85% of the money, and
+sector limits. Rules and pass marks were fixed first. To count, a setting had to beat ours in December and in all
+months, in both 2010-2017 and 2018-2025.
+
+**Found:**
+- **Splitting each stock into 8 lots instead of 4 helps a little at every goal.** Prize chance in all months is
+  13.1% against 10.1%. December stays the same at +1%, and rises to 13.0% at +2%. 2 lots is clearly worse (about 6%).
+- Only "8 lots, +2% goal" passed the strict test. "8 lots, +1%" qualifies more often (76% against 72%).
+- The other ideas did not help: more stocks, more or less money, a bigger trade cap, or different sector limits.
+- On KGI's September ticks, 8 lots gives the same result as 4: −2.19% (+1%) and −2.13% (+2%) against −2.14%.
+  All qualify. A falling month leaves Harvest little to do, so this window cannot separate them.
+
+**Next:** If the team adds the falling-market low beta switch, consider 8 lots. The gain is small, about 1-3 points.
+Test it on a rising window in TradeSim first.
+
+**Where:** `research/param_check.py`, `research/param_check_contests.csv`; candidate runs in
+`research/fast_harvest_runs/run_Candidate_lb8*.txt`.
+
 ### 29 Nov 2026: Why December, a drawdown brake, survivorship, and low beta in TradeSim (Protocol)
 - **Did:** four checks on Low beta 5 at 80%, rules fixed first (`research/why_december.py`, `brake_check.py`, `survivor_check.py`, `tradesim/strategy/Candidate*.py`).
 - **Found:**

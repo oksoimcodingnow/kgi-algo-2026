@@ -108,6 +108,7 @@ def build_plan(handler, start, force_low_beta=False):
 
 class Candidate(Strategy_template):
     FORCE_LOW_BETA = False
+    LOTS, GOAL = 4, 1.01  # Harvest lots per stock and sell goal (gross)
     plans = {}  # speed cache only: the same plan is rebuilt from the same closes after any restart
 
     def __init__(self, handler):
@@ -139,7 +140,7 @@ class Candidate(Strategy_template):
         if held < target and self.sold_on != date:
             size = target - held
             if symbol in plan["sleeve"]:
-                size = min(size, math.ceil(target / 400) * 100)  # buy Harvest stocks in 4 lots
+                size = min(size, math.ceil(target / (100 * self.LOTS)) * 100)  # buy Harvest stocks in LOTS lots
             size = min(size, int(self.handler.get_cash_balance() / (price * 1.02)) // 100 * 100)
             if size > 0:
                 self.handler.create_order_at_market(size, "Buy", symbol)
@@ -152,8 +153,8 @@ class Candidate(Strategy_template):
             return
         oldest = lots[0]
         entry = oldest.get_buy_price() / (1 + FEE)
-        step = tick_size(entry * 1.01, date)
-        goal = math.ceil(entry * 1.01 / step - 1e-9) * step  # +1%, rounded up to a valid price
+        step = tick_size(entry * self.GOAL, date)
+        goal = math.ceil(entry * self.GOAL / step - 1e-9) * step  # the goal, rounded up to a valid price
         if price - tick_size(price, date) + 1e-9 >= goal:  # a market sell fills one tick below the last price
             self.handler.create_order_at_market(oldest.get_actual_vol(), "Sell", symbol)
             if self.handler.get_total_stock_volume_by_symbol(symbol) < held:
