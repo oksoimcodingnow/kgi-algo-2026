@@ -119,6 +119,22 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 29 Nov 2026: Why December, a drawdown brake, survivorship, and low beta in TradeSim (Protocol)
+- **Did:** four checks on Low beta 5 at 80%, rules fixed first (`research/why_december.py`, `brake_check.py`, `survivor_check.py`, `tradesim/strategy/Candidate*.py`).
+- **Found:**
+  - Why December: a small real effect. High-beta stocks tend to lag in December (low-beta third beats high-beta third by +1.2 points in December, about 0 in other months, 10 of 16 years). It is not that SET50 fell more, and not one or two lucky stocks.
+  - Drawdown brake: both versions fail. Stopping buy-backs breaks the 50% exposure rule; cutting to 55% sells losers and can make the average trade negative.
+  - Survivorship: adding 36 past big stocks did not hurt. Prize chance went up a little (December 11.7% to 14.9%, all months 10.1% to 12.3%), qualifying went down (about 71%).
+  - TradeSim on real September ticks: low beta 5 at 80% made −2.14% while SET50 made −4.10% (+1.96 points), qualified, 100% win rate. One window only.
+- **Next:** team decision on adding the falling-market switch to the submission. Plan for about 10-15% prize chance and about 1 in 4 failing to qualify.
+- **Where:** STATE.md has every number.
+
+### 29 Nov 2026: Is the 120-day beta pick lucky? Partly (Protocol)
+- **Did:** same contests, 5 stocks at 80%, but picked by 60-day beta, 250-day beta or lowest volatility instead (`research/pick_check.py`). Also tried a Harvest cap of 30 in TradeSim.
+- **Found:** in December, 120-day beta stands alone (prize 11.7% of starts); the others get 3-7%. So part of the December number is luck. Across all months, 120-day and 250-day beta both win about 10% of starts (Defensive 2%), so beta picking is real; low volatility is not (3%). Expect about 10%, not 12-33%. Cap 30 changed nothing (22 trades, same return).
+- **Next:** keep 120-day beta and Harvest cap 20. Use about 10% as the honest prize chance when the team decides.
+- **Where:** `research/pick_check.py`, STATE.md.
+
 ### 29 Nov 2026: Best plan so far, and a faster Harvest test (Protocol)
 - **Did:** pulled the December tests together into one plan, and tested Harvest with more trades in TradeSim (9-30 Sep, practice only, `tradesim/strategy/Fast_*.py`).
 - **Found:** best plan so far, chosen from the reading after the 16 Dec close, Harvest always on:
