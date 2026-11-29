@@ -128,13 +128,15 @@ growth or debt (from Settrade's public statements) help pick stocks.
 - **The new plan:** buy the 5 calmest liquid SET50 stocks (lowest beta over 120 days, sector limits), with 80% of
   the money. Harvest runs in 8 lots at +2%. Past prices: about 13% prize chance per start, qualifies about 72-83%.
 - On KGI's September ticks it made −2.13% while SET50 fell 4.10%: +1.97 points, and it qualifies.
+- **P/E did not help either.** Cheap stocks (low P/E) did worse than dear ones over 20 days, and keeping only
+  the cheaper half halved the prize chance (13% down to 6-7%).
 - **Financial statements did not help over 20 days.** None of the three measures picked better stocks, and
   filtering the low-beta picks by them lowered the prize chance. In December, high-profit stocks did worse.
 - KGI's official repo still has the old file. It changes only when Protocol says to push.
 
 **Next:** Push the new file to KGI's official repo (needs Protocol's OK), then check that KGI's test passes.
 
-**Where:** `tradesim/strategy/Randomly_protocol.py`, `research/fund_check.py`, `STATE.md`.
+**Where:** `tradesim/strategy/Randomly_protocol.py`, `research/fund_check.py`, `research/pe_check.py`, `STATE.md`.
 
 ### 29 Nov 2026: More risk and a sleeve of signal trades did not help (Protocol)
 
