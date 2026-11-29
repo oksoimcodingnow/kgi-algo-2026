@@ -126,7 +126,7 @@ Newest first. Keep each entry to a few short lines.
   - **Rising:** Momentum 10 at 70% (already in our file). **Flat:** Defensive 60% (already in our file).
   - "Prize" means about a top-3 Best Alpha place (other leagues' top 3 are +2.0 to +2.8 points above SET50), not 1st.
   - Faster Harvest: removing the 20-trade cap only gave 24 trades (sell at +0.5%: 26) in a falling September and cost a little return. Many teams already have a 100% win rate, so Precision Trader depends on KGI's unknown tie-break.
-- **Next:** team OK on the plan, then add the falling-market switch to `Randomly_protocol.py`, test it, and push to KGI's main before 17 Dec 09:30. Ask KGI about outside data and the Precision Trader tie-break. Recheck picks and news after the 16 Dec close. Fast C (same-day buy-back) result still to come.
+- **Next:** team OK on the plan, then add the falling-market switch to `Randomly_protocol.py`, test it, and push to KGI's main before 17 Dec 09:30. Ask KGI about outside data and the Precision Trader tie-break. Recheck picks and news after the 16 Dec close. Fast C, buying back the same day: 347 trades at 100%, but 1.1 points worse than our bot, so it only makes sense if KGI breaks Precision Trader ties by number of trades.
 - **Where:** `research/december_backtest.py`, `research/low_beta_check.py`, `research/ytd_check.py`, `research/fast_harvest_runs/`, STATE.md.
 
 ### 29 Nov 2026: Does low beta only work after a down year? No (Protocol)
