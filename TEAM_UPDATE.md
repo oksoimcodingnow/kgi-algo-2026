@@ -119,6 +119,25 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 29 Nov 2026: More risk and a sleeve of signal trades did not help (Protocol)
+
+**Did:** Tested riskier 5-stock versions at 95% of the money, and Protocol's idea of extra small trades from four
+signals (breakout, dip, strong day, pullback), each sold only at a profit, on top of low beta 5 at 80%.
+Pass marks were fixed first.
+
+**Found:**
+- **More risk does not raise the prize chance.** No version beat SET50 by 2+ points in more than about 25% of
+  starts, even ignoring qualification. Riskier picks just fail to qualify more often.
+- **The signal trades lowered the December prize chance in every version** (13.0% down to 7-12%). Most trades that
+  never reached their goal were still open, and losing, at the end.
+- **Best so far is still D:** low beta 5 at 80%, 8 lots, +2% goal. Prize chance about 13% per start. In falling
+  Decembers it was 33%, but that comes from only 6 years.
+
+**Next:** Choose B (low beta only after a fall) or D (always low beta) for the submission. Test fundamentals
+(P/E, earnings) as research only, until KGI answers on outside data.
+
+**Where:** `research/risk_check.py`, `research/swing_check.py`, and their `_contests.csv` files; numbers in `STATE.md`.
+
 ### 29 Nov 2026: Testing other settings: 8 smaller Harvest lots look a little better (Protocol)
 
 **Did:** Tried 28 other settings for Low beta 5 at 80% on past prices (2010-2025): the Harvest goal (0.5% to 3%),
