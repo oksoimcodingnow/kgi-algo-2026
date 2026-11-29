@@ -119,6 +119,23 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 29 Nov 2026: New submission plan (low beta 5) and a fundamentals check (Protocol)
+
+**Did:** Changed `tradesim/strategy/Randomly_protocol.py` in our repo to plan D. Tested whether profit, profit
+growth or debt (from Settrade's public statements) help pick stocks.
+
+**Found:**
+- **The new plan:** buy the 5 calmest liquid SET50 stocks (lowest beta over 120 days, sector limits), with 80% of
+  the money. Harvest runs in 8 lots at +2%. Past prices: about 13% prize chance per start, qualifies about 72-83%.
+- On KGI's September ticks it made −2.13% while SET50 fell 4.10%: +1.97 points, and it qualifies.
+- **Financial statements did not help over 20 days.** None of the three measures picked better stocks, and
+  filtering the low-beta picks by them lowered the prize chance. In December, high-profit stocks did worse.
+- KGI's official repo still has the old file. It changes only when Protocol says to push.
+
+**Next:** Push the new file to KGI's official repo (needs Protocol's OK), then check that KGI's test passes.
+
+**Where:** `tradesim/strategy/Randomly_protocol.py`, `research/fund_check.py`, `STATE.md`.
+
 ### 29 Nov 2026: More risk and a sleeve of signal trades did not help (Protocol)
 
 **Did:** Tested riskier 5-stock versions at 95% of the money, and Protocol's idea of extra small trades from four

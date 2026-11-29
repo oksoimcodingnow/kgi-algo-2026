@@ -1,11 +1,10 @@
-"""Randomly_protocol: Defensive + Harvest for KGI Algo Trading 2026, KM League.
+"""Randomly_protocol: Low beta 5 + Harvest for KGI Algo Trading 2026, KM League.
 
 The plan is chosen once, from closes before the start day, and never changes:
-- If SET50 rose more than 5% over the 63 trading days before the start: the 10 strongest stocks
-  (63 to 5 days ago, at most 2 per sector, 3 for banks and finance, 2 oil-linked), 70% of the money.
-- Otherwise: every liquid SET50 stock, equal weight, 60% of the money.
-Harvest: the 8 core stocks with the cheapest tick cost are bought in 8 lots. When the oldest lot is up 1%
-after costs, it is sold and bought back the next day. At most 20 closed trades. Nothing is sold at the end.
+- From the liquid SET50 stocks, take the 5 with the lowest beta to SET50 over the last 120 trading days
+  (at most 2 per sector, 3 for banks and finance, 2 oil-linked). Put 80% of the money in them, equal weight.
+Harvest: each stock is bought in 8 lots. When the oldest lot is up 2% after costs, it is sold and bought back
+the next day. At most 20 closed trades. Nothing is sold at the end.
 
 The bot keeps no memory between days. Each day it rebuilds the same plan from the same past closes,
 and reads what it already holds from the portfolio.
@@ -40,11 +39,27 @@ def start_for(date):
     return CONTEST_START if date >= "2026-12-01" else TRIAL_START
 
 
+def beta(bars, market, days=120):
+    """Beta of daily returns against SET50 over the last 120 days both traded."""
+    close = {bar["Date"]: bar["Close"] for bar in market}
+    pairs = []
+    for before, bar in zip(bars, bars[1:]):
+        if before["Date"] in close and bar["Date"] in close and close[before["Date"]] > 0:
+            pairs.append((bar["Close"] / before["Close"] - 1, close[bar["Date"]] / close[before["Date"]] - 1))
+    pairs = pairs[-days:]
+    if len(pairs) < 100:
+        return None
+    mean_s = sum(s for s, _ in pairs) / len(pairs)
+    mean_m = sum(m for _, m in pairs) / len(pairs)
+    cov = sum((s - mean_s) * (m - mean_m) for s, m in pairs) / (len(pairs) - 1)
+    var = sum((m - mean_m) ** 2 for _, m in pairs) / (len(pairs) - 1)
+    return cov / var if var > 0 else None
+
+
 def build_plan(handler, start):
     market = [bar for bar in handler.get_historical_data("SET50", 420) if bar["Date"] < start]
-    if len(market) < 64:
+    if len(market) < 120:
         return None
-    rising = market[-1]["Close"] / market[-64]["Close"] - 1 > 0.05
     history, names = {}, []
     for symbol in SECTORS:
         bars = [bar for bar in handler.get_historical_data(symbol, 420) if bar["Date"] < start]
@@ -55,22 +70,20 @@ def build_plan(handler, start):
         if value >= 100_000_000 and 2 * tick_size(price, RULE_TICK_DATE) / price + 2 * FEE <= 0.013:
             history[symbol] = bars
             names.append(symbol)
-    if not names:
-        return None
 
-    if rising:
-        ranked = sorted(names, key=lambda s: history[s][-6]["Close"] / history[s][-64]["Close"], reverse=True)
-        core, used = [], {}
-        for symbol in ranked:
-            group = "OIL" if symbol in OIL else "FIN" if SECTORS[symbol] in ("BANK", "FIN") else SECTORS[symbol]
-            if used.get(group, 0) < (3 if group == "FIN" else 2):
-                core.append(symbol)
-                used[group] = used.get(group, 0) + 1
-            if len(core) == 10:
-                break
-    else:
-        core = sorted(names)
-    money = (0.70 if rising else 0.60) * CAPITAL / len(core)
+    betas = {s: beta(history[s], market) for s in names}
+    ranked = sorted((s for s in names if betas[s] is not None), key=lambda s: (betas[s], s))
+    core, used = [], {}
+    for symbol in ranked:
+        group = "OIL" if symbol in OIL else "FIN" if SECTORS[symbol] in ("BANK", "FIN") else SECTORS[symbol]
+        if used.get(group, 0) < (3 if group == "FIN" else 2):
+            core.append(symbol)
+            used[group] = used.get(group, 0) + 1
+        if len(core) == 5:
+            break
+    if len(core) < 5:
+        return None
+    money = 0.80 * CAPITAL / len(core)
     targets = {}
     for symbol in core:
         price = history[symbol][-1]["Close"]
@@ -122,8 +135,8 @@ class Randomly_protocol(Strategy_template):
             return
         oldest = lots[0]
         entry = oldest.get_buy_price() / (1 + FEE)
-        step = tick_size(entry * 1.01, date)
-        goal = math.ceil(entry * 1.01 / step - 1e-9) * step  # +1%, rounded up to a valid price
+        step = tick_size(entry * 1.02, date)
+        goal = math.ceil(entry * 1.02 / step - 1e-9) * step  # +2%, rounded up to a valid price
         if price - tick_size(price, date) + 1e-9 >= goal:  # a market sell fills one tick below the last price
             self.handler.create_order_at_market(oldest.get_actual_vol(), "Sell", symbol)
             if self.handler.get_total_stock_volume_by_symbol(symbol) < held:
