@@ -15,10 +15,10 @@ If results, plans or next steps changed, update `TEAM_UPDATE.md` in the same com
 
 ## Rules
 - Never push without the OK of the person you are working with, in that session.
-- Do not add a submission strategy until KGI answers whether AI tools are allowed. Research code is fine.
-- Whoever submits must be able to explain every line, because winners submit a video explaining the code.
+- AI help is allowed for the submission strategy (team decision, 29 Nov 2026).
+- Whoever submits must be able to explain every line, because winners submit a video explaining the code. Keep the strategy short and plain for that reason.
 - Do not use outside market or financial data in a strategy until KGI confirms it is allowed.
-- Do not rely on closing only winning trades until KGI answers question 9 in `ASK_KGI.md`.
+- Closing only winning trades (Harvest) is treated as allowed: KGI replied "if you sent a strategy and it works, it works" (29 Nov 2026). It was verbal, so keep a record.
 - Do not edit KGI's engine. Practice strategies must not go into KGI's official repo.
 - Do not change a frozen plan or result in `research/pretests/`. Start a new version instead.
 - Do not commit KGI's zip or market data, secrets, student IDs or personal emails.

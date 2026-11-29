@@ -119,6 +119,72 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 29 Nov 2026: Best plan so far, and a faster Harvest test (Protocol)
+- **Did:** pulled the December tests together into one plan, and tested Harvest with more trades in TradeSim (9-30 Sep, practice only, `tradesim/strategy/Fast_*.py`).
+- **Found:** best plan so far, chosen from the reading after the 16 Dec close, Harvest always on:
+  - **Falling** (SET50 down more than 5% over 63 days, today's reading): **Low beta 5 at 80%**, the 5 lowest-beta liquid stocks, 1.6M baht each. December 2010-2025: qualifies 82%, prize in 11.7% of starts and 5 of 16 years (Defensive 1.3%, 1 year), worst year −9.1%. Picks on the 18 Nov close: PTTEP, BH, TU, OSP, HMPRO.
+  - **Rising:** Momentum 10 at 70% (already in our file). **Flat:** Defensive 60% (already in our file).
+  - "Prize" means about a top-3 Best Alpha place (other leagues' top 3 are +2.0 to +2.8 points above SET50), not 1st.
+  - Faster Harvest: removing the 20-trade cap only gave 24 trades (sell at +0.5%: 26) in a falling September and cost a little return. Many teams already have a 100% win rate, so Precision Trader depends on KGI's unknown tie-break.
+- **Next:** team OK on the plan, then add the falling-market switch to `Randomly_protocol.py`, test it, and push to KGI's main before 17 Dec 09:30. Ask KGI about outside data and the Precision Trader tie-break. Recheck picks and news after the 16 Dec close. Fast C (same-day buy-back) result still to come.
+- **Where:** `research/december_backtest.py`, `research/low_beta_check.py`, `research/ytd_check.py`, `research/fast_harvest_runs/`, STATE.md.
+
+### 29 Nov 2026: Does low beta only work after a down year? No (Protocol)
+- **Did:** in December, low beta beat SET50 in 5 of 7 years when SET50 was down for the year, and in 0 of 9 when it was up. 2026 is up about 21%, so this looked like a warning. We tested the idea on February to November starts, with the rules fixed first (`research/ytd_check.py`).
+- **Found:** it fails all 4 checks. Outside December it even goes the other way: low beta wins a prize in 15.0% of starts after an up year and 5.0% after a down year. So the December split was most likely luck, and 2026 being an up year is not a reason to drop low beta.
+- **Next:** decide on the low beta switch with the 16 Dec reading, as planned.
+- **Where:** `research/ytd_check.py`; data `research/low_beta_check_all_months.csv`.
+
+### 29 Nov 2026: Is low beta real, or a December fluke? (Protocol)
+- **Did:** two tests with rules fixed first (`research/low_beta_check.py`). A: low beta against Defensive in every month, 2010-2025 (a start every 5th day). B: nearby settings in December (3, 5 or 8 stocks at 80, 90 or 95%).
+- **Found:** low beta raises the prize chance in every kind of market, but only to about 8-17% of starts (Defensive 1-5%), and it qualifies only 65-75% of the time. Outside December, Recession starts win just 5.8%. In December they win 36.4%, but that is only 11 starts. 5 stocks is the sweet spot: 8 stocks wins less often. 3 stocks breaks KGI's "at least 5 stocks" rule (our simulator does not check it). Money level (80/90/95%) barely matters.
+- **Next:** decide with the team. If we switch, use exactly 5 stocks, and maybe 80% (same prize chance, slightly fewer failures).
+- **Where:** `research/low_beta_check.py`, `research/low_beta_check_all_months.csv`.
+
+### 29 Nov 2026: News behind the low-beta picks' big December moves (Protocol)
+- **Did:** listed the 5 low-beta picks for every 17 Dec start from 2010 to 2025, and searched news for moves of 7+ points against SET50. Also checked news for today's picks.
+- **Found:** the big losses came from **government policy on regulated businesses**: in 2024, Thaksin's electricity tariff pledge (GPSC −22%), and likely the debt relief and lending rules (MTC −12%). The big gains came from company or sector events: DELTA's index additions in 2020 (+68%), and pork prices during swine fever for CPF in 2022 (+10%). Other years had no clear news. Today's picks are PTTEP, BH, TU, OSP and HMPRO. None is a power producer or a lender, but TU was downgraded by JPMorgan on tuna costs, BH depends on Middle East patients, and PTTEP follows oil.
+- **Next:** recheck the picks and their news after the 16 Dec close, since the stocks can change. Agree whether we may leave out a stock by hand for policy risk.
+- **Where:** news links are in Protocol's chat notes. Picks come from `research/december_backtest.py` data.
+
+### 29 Nov 2026: December starts over 16 years, with a 50% qualifying bar (Protocol)
+- **Did:** at Protocol's request, accepted qualifying only half the time and tested December-start contests from 2010 to 2025 on public prices. A first run had a date bug, so it was fixed and rerun with the same pass marks.
+- **Found:** two riskier versions passed. **5 low-beta stocks at 90%** won a prize in 5 of 16 years (Defensive: 1) and qualified 78% of the time, but lost 10% in Dec 2024. **10 momentum stocks at 90%** won in 4 years and qualified 62%. Low beta did best after a falling market (2015 and 2023, both prizes), and won nothing in the 11 Decembers after a flat market. It also lost 5.89% on 2-23 Nov 2026, which started flat.
+- **Next:** SET50 is right on the line between flat and falling (−5.65% over 63 days on 18 Nov). Decide whether to switch the submission to low beta when the reading is falling. Only 2 such Decembers exist, so it is a gamble, not a proven edge.
+- **Where:** `research/december_backtest.py`, `research/december_backtest_contests.csv`. Today's SET50 list only, TDEX stands in for SET50, and outside prices are for research only.
+
+### 29 Nov 2026: Taking more risk for a prize (Protocol)
+- **Did:** scored our versions by prize chance: qualify, finish at 0% or better, and beat SET50 by 2+ points. Then tested 4 riskier versions on contests that start after a flat or falling market, which is likely for 17 Dec.
+- **Found:** Defensive almost never wins a prize (0 of 351 such contests). Riskier versions win sometimes (1-8%) but fail to qualify far more often (qualifying 25-90%), and **none passed** the pass marks we set first. On the real 2-23 Nov dates, three of the four lost 5-6% and failed to qualify. Only "5 stocks strongest over 20 days at 90%" held up there (−1.44%, qualified), but it qualifies in only 42% of contests since Oct 2025.
+- **Next:** decide together how much qualifying chance we will give up for a small prize chance. Bigger positions alone do not create an edge in a falling market.
+- **Where:** `research/risk_up.py`, `research/risk_up_contests.csv`. The submitted file on the official `main` (green on 29 Nov) is unchanged.
+
+### 29 Nov 2026: First submission file (Protocol)
+- **Did:** read KGI's official repo rules and wrote `tradesim/strategy/Randomly_protocol.py`: Defensive + Harvest, switching to Momentum 70% only after a rising market. It starts on 17 Dec, or on 9 Sep for KGI's trial run.
+- **Found:** it matches the tested practice bot to the baht on 9-30 Sep (−4.39%, 20 closed trades, qualifies), gives the same result when restarted every day, and passes KGI's banned-code checks.
+- **Next:** push it to `main` of the official repo, `KMITL-Randomly_protocol`, and check that KGI's check turns green. Only one strategy file is allowed on `main`, so the test file `Harvest_restart.py` must stay off it. KGI uses whatever is on `main` at 09:30 on 17 Dec. A team with no passing file by then is out for the whole contest.
+- **Where:** `tradesim/strategy/Randomly_protocol.py`. KGI's rules: `README.md` and `docs/competitor_guide.md` in the official repo.
+
+### 29 Nov 2026: KGI's reply and the official repo invite (Protocol)
+- **Did:** read KGI's 24 Nov email reply. KGI also invited Protocol to our official repo, `KGI-ALGO-trading-2026/KMITL-Randomly_protocol`, on 27 Nov.
+- **Found:** the KMITL seminar is 11 Dec, 09:00-12:00, room E12-704 (floor 7, Engineering building 12), with no live stream. The e-learning can be done before it. The contest runs 17 Dec-15 Jan, and our strategy must pass KGI's test **before** it starts. KM League counts all three universities together; with more than 40 teams there are 14 prizes worth up to 150,000 baht. NAV does not include dividends. Stocks still held are marked to market, so there is no forced sale at the end. **KGI did not answer whether closing only winners is allowed**, and did not answer about AI tools or outside data.
+- **Later on 29 Nov:** Protocol accepted the repo invite. When asked again, KGI said that if a strategy is sent and it works, it works. We read this as: closing only winners is allowed if the strategy passes KGI's system. It is a spoken answer, not a written rule, so keep a copy of the message.
+- **AI tools:** team decision, we use AI help like the other teams. We must still be able to explain every line in the winners' video.
+- **Next:** build the real strategy on Defensive + Harvest. It needs no outside data, which KGI has still not allowed.
+- **Where:** KGI's email reply and the GitHub invite.
+
+### 24 Nov 2026: December check over 2008-2024 (Protocol)
+- **Did:** repeated the December stock check over 17 years. The years 2008-2015 gave a fair test of the stocks we found on 2016-2025.
+- **Found:** most of the earlier pattern faded. Buying past December winners gave no reliable edge. Consumer stocks led in 2008-2015 but trailed in 2016-2024, so the bonus idea is not stable. IVL failed the fair test. **TISCO is the one lead left:** on 17-30 Dec it rose in 14 of 17 years and beat the average stock in 12, including 6 of the 8 fair-test years. With 45 stocks, one such result could still be luck.
+- **Next:** do not build a strategy on this yet. If we continue, test TISCO on the real 17 Dec-15 Jan dates with costs and KGI's rules.
+- **Where:** `research/december_long.py`, `research/december_long.csv`. Public prices, no dividends, and today's SET50 list, which leaves out past losers.
+
+### 24 Nov 2026: Which stocks rise from 11 to 30 December (Protocol)
+- **Did:** checked 48 of today's SET50 stocks over the last 10 Decembers using public daily prices, to test whether year-end bonuses lift consumer stocks.
+- **Found:** the bonus idea did **not** show up. Consumer stocks trailed the others in 7 of 10 years. The steadiest stocks were GPSC (up 9 of 10 years), IVL, TISCO and SCC, but only IVL passed our bar for 11-30 Dec and only SCC for 17-30 Dec, so this may be luck. Buying past December winners helped by 1.67 points on 11-30 Dec, but only 0.44 on 17-30 Dec, the part inside our contest.
+- **Next:** treat this as a lead only. Do not put it in a strategy unless KGI allows outside data, and test it on the contest's real 17 Dec-15 Jan dates first.
+- **Where:** `research/december_stocks.py`, `research/december_stocks.csv`. Today's SET50 list leaves out past losers, so results look better than they really were.
+
 ### 24 Nov 2026: Market-adjusted momentum (Protocol)
 - **Did:** tested the 10 stocks that most beat what their beta predicted, at 60% with Harvest, against Defensive over 618 past contests and on 2-23 Nov. The pass marks were written first.
 - **Found:** it **failed**. It improved the older period (median −0.62% vs −1.03%), but trailed Defensive from Oct 2025 (+0.44% vs +0.57%). On 2-23 Nov it lost 3.66% against Defensive's 1.86%. It picked the same 10 stocks as plain momentum, so the adjustment did not avoid November's losers.
