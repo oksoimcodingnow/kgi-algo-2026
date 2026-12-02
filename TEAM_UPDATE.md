@@ -3,7 +3,7 @@
 **Start here.** This page says where we are and what to do next, in plain language.
 Details live in `STATE.md`. Competition rules live in `RULES.md`.
 
-Last updated: 24 Nov 2026
+Last updated: 2 Dec 2026
 
 ## Handoff: read this first (24 Nov)
 
@@ -118,6 +118,15 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 ## Latest updates
 
 Newest first. Keep each entry to a few short lines.
+
+### 2 Dec 2026: Second settings check, and 16 lots (Protocol)
+
+**Did:** Tried more settings around our plan (`research/param_check2.py`): lots, goal, trade cap, share of money.
+**Found:** Nothing passed the strict test. More lots keep helping a little: 16 lots at +2% gives about 14% prize
+chance per start against 13%, qualifies about the same, and is never worse in any period. Protocol chose to use it.
+On KGI's September ticks: −2.11% while SET50 fell 4.10% (+1.99 points), 12 trips, qualifies.
+**Next:** Push to KGI's official repo after Protocol's OK and check KGI validate is green.
+**Where:** `tradesim/strategy/Randomly_protocol.py` (`target / 1600`), `STATE.md`, `research/fast_harvest_runs/run_Randomly_protocol_16lots.txt`.
 
 ### 29 Nov 2026: New submission plan (low beta 5) and a fundamentals check (Protocol)
 

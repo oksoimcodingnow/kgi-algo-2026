@@ -3,7 +3,7 @@
 The plan is chosen once, from closes before the start day, and never changes:
 - From the liquid SET50 stocks, take the 5 with the lowest beta to SET50 over the last 120 trading days
   (at most 2 per sector, 3 for banks and finance, 2 oil-linked). Put 80% of the money in them, equal weight.
-Harvest: each stock is bought in 8 lots. When the oldest lot is up 2% after costs, it is sold and bought back
+Harvest: each stock is bought in 16 lots. When the oldest lot is up 2% after costs, it is sold and bought back
 the next day. At most 20 closed trades. Nothing is sold at the end.
 
 The bot keeps no memory between days. Each day it rebuilds the same plan from the same past closes,
@@ -122,7 +122,7 @@ class Randomly_protocol(Strategy_template):
         if held < target and self.sold_on != date:
             size = target - held
             if symbol in plan["sleeve"]:
-                size = min(size, math.ceil(target / 800) * 100)  # buy Harvest stocks in 8 lots
+                size = min(size, math.ceil(target / 1600) * 100)  # buy Harvest stocks in 16 lots
             size = min(size, int(self.handler.get_cash_balance() / (price * 1.02)) // 100 * 100)
             if size > 0:
                 self.handler.create_order_at_market(size, "Buy", symbol)
