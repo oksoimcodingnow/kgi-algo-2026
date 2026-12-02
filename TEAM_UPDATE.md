@@ -119,6 +119,16 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 2 Dec 2026: Fallback goal for too few trades (Protocol)
+
+**Did:** Tested lowering the Harvest goal late in the contest if we have fewer than 5 round trips (`research/fallback_check.py`).
+**Found:** It does not help in December: those bad starts have 0-1 trades because the stocks fall all month, so even
++0.5% is never reached. It helps a little in other months (qualify 72.5% -> 75.3%). Failed our test, not applied.
+Most December failures come from drawdown, not from too few trades. KGI's engine sells the oldest lot first, so
+"buy cheap extra lots and sell those" is not possible.
+**Next:** Nothing to change. Push the 16-lot file after Protocol's OK.
+**Where:** `research/fallback_check.py`, `STATE.md`.
+
 ### 2 Dec 2026: Second settings check, and 16 lots (Protocol)
 
 **Did:** Tried more settings around our plan (`research/param_check2.py`): lots, goal, trade cap, share of money.
