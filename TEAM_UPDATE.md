@@ -119,6 +119,15 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 3 Dec 2026: Our current plan on the real November contest (Protocol)
+
+**Did:** Ran the submitted plan (low beta 5, 16 lots, +2%) on the MU/CU/TU contest dates, 2-23 Nov, against KGI's board.
+**Found:** It would have come **last**: −4.87% (SET50 −2.99%), rank 38 of 38 teams that passed. PTTEP, PTT and BH
+fell 10-13%. At 19 Nov it even failed the drawdown rule. The old Defensive plan made −1.86% (about 16th-23rd).
+One month only, but it shows the plan's risk: 5 stocks, and two of them can be oil.
+**Next:** Protocol to decide whether to keep it, cap oil at 1, or use more stocks.
+**Where:** `STATE.md` (3 Dec entry).
+
 ### 2 Dec 2026: Fallback goal for too few trades (Protocol)
 
 **Did:** Tested lowering the Harvest goal late in the contest if we have fewer than 5 round trips (`research/fallback_check.py`).
