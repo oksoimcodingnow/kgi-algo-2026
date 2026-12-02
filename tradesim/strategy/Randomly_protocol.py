@@ -2,7 +2,7 @@
 
 The plan is chosen once, from closes before the start day, and never changes:
 - From the liquid SET50 stocks, take the 5 with the lowest beta to SET50 over the last 120 trading days
-  (at most 2 per sector, 3 for banks and finance, 2 oil-linked). Put 80% of the money in them, equal weight.
+  (at most 2 per sector, 3 for banks and finance, 1 oil-linked). Put 80% of the money in them, equal weight.
 Harvest: each stock is bought in 16 lots. When the oldest lot is up 2% after costs, it is sold and bought back
 the next day. At most 20 closed trades. Nothing is sold at the end.
 
@@ -76,7 +76,7 @@ def build_plan(handler, start):
     core, used = [], {}
     for symbol in ranked:
         group = "OIL" if symbol in OIL else "FIN" if SECTORS[symbol] in ("BANK", "FIN") else SECTORS[symbol]
-        if used.get(group, 0) < (3 if group == "FIN" else 2):
+        if used.get(group, 0) < (3 if group == "FIN" else 1 if group == "OIL" else 2):
             core.append(symbol)
             used[group] = used.get(group, 0) + 1
         if len(core) == 5:

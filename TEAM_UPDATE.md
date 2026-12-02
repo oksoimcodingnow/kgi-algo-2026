@@ -119,6 +119,15 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 3 Dec 2026: At most 1 oil stock (Protocol)
+
+**Did:** Tested allowing only 1 oil-linked stock instead of 2 (`research/oil_cap_check.py`). Passed, so `Randomly_protocol.py` now uses it.
+**Found:** On past prices it changes the picks in only about 7% of starts and is never worse (December prize 14.3% -> 14.9%).
+November contest dates: −3.39% instead of −4.87%, rank 33 of 38 instead of last, and it no longer fails drawdown on 19 Nov.
+KGI's September ticks: −3.19% instead of −2.11%, still qualifies. Single months go both ways.
+**Next:** Push to KGI's official repo after Protocol's OK.
+**Where:** `research/oil_cap_check.py`, `STATE.md`, `research/fast_harvest_runs/run_Randomly_protocol_oil1.txt`.
+
 ### 3 Dec 2026: Our current plan on the real November contest (Protocol)
 
 **Did:** Ran the submitted plan (low beta 5, 16 lots, +2%) on the MU/CU/TU contest dates, 2-23 Nov, against KGI's board.
