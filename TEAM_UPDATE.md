@@ -119,6 +119,14 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 3 Dec 2026: Which plan wins calm Decembers? (Protocol)
+
+**Did:** In past Decembers that started with low correlation (7 years), compared 7 plans (`research/calm_check.py`).
+**Found:** Nothing passed. Momentum came closest: prize 23% of starts against our 2%, but only in 3 of 7 years and
+it qualifies only 56% of the time. Defensive always qualifies but never wins. Plan D stays.
+**Next:** Re-measure correlation at the 16 Dec close.
+**Where:** `research/calm_check.py`, `STATE.md`.
+
 ### 3 Dec 2026: More stocks when correlation is low? (Protocol)
 
 **Did:** Tested holding 6-8 stocks instead of 5 when SET50 stocks move apart (`research/corr_rule_check.py`).
