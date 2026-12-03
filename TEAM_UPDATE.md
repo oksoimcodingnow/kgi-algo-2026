@@ -119,6 +119,16 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 3 Dec 2026: Econometrics check (Protocol)
+
+**Did:** Regressions on 15 years of SET50 prices (`research/econ_check.py`).
+**Found:** (1) Low-beta stocks did earn more over 20 days (t −2.3), so our plan's idea is real, but weaker since 2018.
+(2) A rising SET50 over the last 63 days slightly predicts our plan beating SET50, but a switch rule built on it
+cut the December prize chance from 15.6% to 5.2%. Not applied. (3) In December, a more volatile SET50 went with our plan
+beating SET50 by more (t 5.0); noted only, not a rule.
+**Next:** Nothing to change. Check SET50's 20-day volatility at the 16 Dec close as extra context.
+**Where:** `research/econ_check.py`, `STATE.md`.
+
 ### 3 Dec 2026: At most 1 oil stock (Protocol)
 
 **Did:** Tested allowing only 1 oil-linked stock instead of 2 (`research/oil_cap_check.py`). Passed, so `Randomly_protocol.py` now uses it.
