@@ -119,6 +119,16 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 3 Dec 2026: Going for Most Active and Precision (Protocol, practice only)
+
+**Did:** Tried two practice bots on KGI's September ticks: plan D plus a separate fast sleeve, and plan D with its own
+stocks traded fast (+0.5%, buy back the same day, no limit).
+**Found:** The separate sleeve made 0 extra trades (its stocks only fell). Trading the core fast made **336 round trips,
+all winners**, qualified, but returned −4.36% against −3.19% for plan D (about 1.2 points worse). The busiest team on
+November's board had 167 trips.
+**Next:** Protocol to choose: chase Best Alpha (plan D) or the 10 Most Active / Precision prizes (fast core).
+**Where:** `tradesim/strategy/Active_hybrid.py`, `Active_core.py`, `research/fast_harvest_runs/`.
+
 ### 3 Dec 2026: Momentum adjusted for beta (Protocol)
 
 **Did:** Tested three ways to mix momentum with beta (`research/blend_check.py`).
