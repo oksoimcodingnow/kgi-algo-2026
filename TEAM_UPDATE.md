@@ -119,6 +119,16 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 3 Dec 2026: How much SET50 stocks move together (Protocol)
+
+**Did:** Measured the average correlation between SET50 stocks since 2010 (`research/corr_check.py`).
+**Found:** It jumps in crashes (May 2010, late 2011, Nov 2013, Mar 2020 at about 0.6) and is normally 0.2-0.3. It does
+not warn of a fall in advance. It matters for us: when stocks move apart (low correlation), plan D qualifies only 63% of
+the time against 82% when they move together, because SET50's own drawdown is small and the limit is tight.
+**It is low now (0.195 on 17 Nov, 32nd percentile).** Prize chance is about the same in all three groups.
+**Next:** Protocol to decide whether to test using more stocks when correlation is low.
+**Where:** `research/corr_check.py`, `STATE.md`.
+
 ### 3 Dec 2026: Econometrics check (Protocol)
 
 **Did:** Regressions on 15 years of SET50 prices (`research/econ_check.py`).
