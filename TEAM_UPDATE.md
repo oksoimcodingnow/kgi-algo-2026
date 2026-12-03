@@ -119,6 +119,13 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 3 Dec 2026: Momentum adjusted for beta (Protocol)
+
+**Did:** Tested three ways to mix momentum with beta (`research/blend_check.py`).
+**Found:** None beats our plan. Mixing in beta raises qualifying (up to 70% in December) but lowers the prize chance;
+none wins calm Decembers in 4 of 7 years. Plan D stays.
+**Where:** `research/blend_check.py`, `STATE.md`.
+
 ### 3 Dec 2026: Which plan wins calm Decembers? (Protocol)
 
 **Did:** In past Decembers that started with low correlation (7 years), compared 7 plans (`research/calm_check.py`).
