@@ -119,6 +119,15 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 3 Dec 2026: More stocks when correlation is low? (Protocol)
+
+**Did:** Tested holding 6-8 stocks instead of 5 when SET50 stocks move apart (`research/corr_rule_check.py`).
+**Found:** Failed. It helps qualifying in other months but not in December, and it lowers the prize chance.
+Seen afterwards: in past Decembers that started with low correlation (like now, 0.195), our plan won a prize in only
+1 of 52 starts (2%), against 22% in other Decembers. Qualifying stayed about 81%.
+**Next:** Re-measure correlation at the 16 Dec close. If it is still low, our prize chance is small whatever we do with this plan.
+**Where:** `research/corr_rule_check.py`, `STATE.md`.
+
 ### 3 Dec 2026: How much SET50 stocks move together (Protocol)
 
 **Did:** Measured the average correlation between SET50 stocks since 2010 (`research/corr_check.py`).
