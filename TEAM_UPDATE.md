@@ -119,6 +119,15 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 4 Dec 2026: Combining plan D with fast trading (Protocol, practice only)
+
+**Did:** Built `Combo.py`: some core stocks trade fast (+0.5%, buy back the same day), the rest run plan D. Tried 7 settings on September ticks.
+**Found:** Best by our rule: **2 fast stocks at +0.5%** (Combo_B): −3.78% (plan D −3.19%), **143 round trips, all winners**,
+qualifies. That is above the 5th-busiest qualifying team on November's boards (CU 76, TU 90). More fast stocks give
+more trips but cost more return.
+**Next:** Protocol to decide whether to submit it. Before that it must count its trades from the portfolio (not memory).
+**Where:** `tradesim/strategy/Combo*.py`, `research/fast_harvest_runs/run_Combo_*.txt`, `STATE.md`.
+
 ### 3 Dec 2026: Going for Most Active and Precision (Protocol, practice only)
 
 **Did:** Tried two practice bots on KGI's September ticks: plan D plus a separate fast sleeve, and plan D with its own
