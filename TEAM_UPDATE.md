@@ -119,6 +119,14 @@ It would help us pass that rule, but it may count as unfair. KGI has to answer (
 
 Newest first. Keep each entry to a few short lines.
 
+### 4 Dec 2026: SUBMISSION CHANGED: plan D + fast trading (Protocol)
+
+**Did:** Put the chosen combo into `Randomly_protocol.py` and sent it to KGI's official repo.
+**What it does:** same 5 low-beta stocks as before. The 2 with the cheapest tick are traded fast (sell a lot at +0.5%,
+buy it back the same day); the other 3 keep the +2% rule. Only winning lots are ever sold.
+**Found:** September ticks: −3.78% (SET50 −4.10%), 143 round trips, all winners, qualifies.
+**Next:** Check KGI validate. Re-check picks and correlation after the 16 Dec close.
+
 ### 4 Dec 2026: Combining plan D with fast trading (Protocol, practice only)
 
 **Did:** Built `Combo.py`: some core stocks trade fast (+0.5%, buy back the same day), the rest run plan D. Tried 7 settings on September ticks.

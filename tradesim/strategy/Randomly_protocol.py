@@ -3,8 +3,10 @@
 The plan is chosen once, from closes before the start day, and never changes:
 - From the liquid SET50 stocks, take the 5 with the lowest beta to SET50 over the last 120 trading days
   (at most 2 per sector, 3 for banks and finance, 1 oil-linked). Put 80% of the money in them, equal weight.
-Harvest: each stock is bought in 16 lots. When the oldest lot is up 2% after costs, it is sold and bought back
-the next day. At most 20 closed trades. Nothing is sold at the end.
+Harvest: each stock is bought in 16 lots and only winning lots are ever sold. Nothing is sold at the end.
+- Fast stocks (the 2 with the cheapest tick relative to price): when the oldest lot is up 0.5%, it is sold and
+  bought back the same day. This adds many small winning trades (Most Active / Precision Trader).
+- Slow stocks (the other 3): when the oldest lot is up 2%, it is sold and bought back the next day (Best Alpha).
 
 The bot keeps no memory between days. Each day it rebuilds the same plan from the same past closes,
 and reads what it already holds from the portfolio.
@@ -88,8 +90,9 @@ def build_plan(handler, start):
     for symbol in core:
         price = history[symbol][-1]["Close"]
         targets[symbol] = int(money / ((price + tick_size(price, start)) * (1 + FEE))) // 100 * 100
-    cost = {s: tick_size(history[s][-1]["Close"], RULE_TICK_DATE) / history[s][-1]["Close"] for s in core}
-    return {"targets": targets, "sleeve": set(sorted(core, key=lambda s: (cost[s], s))[:8])}
+    trade_cost = {s: tick_size(history[s][-1]["Close"], start) / history[s][-1]["Close"] for s in core}  # ticks on the days we trade
+    by_cost = sorted(core, key=lambda s: (trade_cost[s], s))
+    return {"targets": targets, "fast": set(by_cost[:2])}
 
 
 class Randomly_protocol(Strategy_template):
@@ -119,25 +122,33 @@ class Randomly_protocol(Strategy_template):
 
         price, target = bar["Close"], plan["targets"][symbol]
         held = self.handler.get_total_stock_volume_by_symbol(symbol)
+        if symbol in plan["fast"]:
+            if held > 0 and self.harvest(symbol, date, price, 1.005):
+                return  # sold; it is bought back on a later bar today
+            if held < target:
+                self.buy(symbol, price, target, held)
+            return
         if held < target and self.sold_on != date:
-            size = target - held
-            if symbol in plan["sleeve"]:
-                size = min(size, math.ceil(target / 1600) * 100)  # buy Harvest stocks in 16 lots
-            size = min(size, int(self.handler.get_cash_balance() / (price * 1.02)) // 100 * 100)
-            if size > 0:
-                self.handler.create_order_at_market(size, "Buy", symbol)
-        elif symbol in plan["sleeve"] and self.sold_on != date and self.handler.get_round_trip_count() < 20:
-            self.harvest(symbol, date, price, held)
+            self.buy(symbol, price, target, held)
+        elif self.sold_on != date and self.harvest(symbol, date, price, 1.02):
+            self.sold_on = date  # do not buy back slow stocks today
 
-    def harvest(self, symbol, date, price, held):
+    def buy(self, symbol, price, target, held):
+        size = min(target - held, math.ceil(target / 1600) * 100)  # buy in 16 lots
+        size = min(size, int(self.handler.get_cash_balance() / (price * 1.02)) // 100 * 100)
+        if size > 0:
+            self.handler.create_order_at_market(size, "Buy", symbol)
+
+    def harvest(self, symbol, date, price, up):
+        """Sell the oldest lot if the price is `up` times its cost (before fees). True if it sold."""
         lots = [lot for lot in self.handler.get_stock_by_symbol(symbol) if lot.get_actual_vol() > 0]
         if not lots:
-            return
-        oldest = lots[0]
-        entry = oldest.get_buy_price() / (1 + FEE)
-        step = tick_size(entry * 1.02, date)
-        goal = math.ceil(entry * 1.02 / step - 1e-9) * step  # +2%, rounded up to a valid price
-        if price - tick_size(price, date) + 1e-9 >= goal:  # a market sell fills one tick below the last price
-            self.handler.create_order_at_market(oldest.get_actual_vol(), "Sell", symbol)
-            if self.handler.get_total_stock_volume_by_symbol(symbol) < held:
-                self.sold_on = date  # do not buy back today
+            return False
+        held = self.handler.get_total_stock_volume_by_symbol(symbol)
+        entry = lots[0].get_buy_price() / (1 + FEE)
+        step = tick_size(entry * up, date)
+        goal = math.ceil(entry * up / step - 1e-9) * step  # rounded up to a valid price
+        if price - tick_size(price, date) + 1e-9 < goal:  # a market sell fills one tick below the last price
+            return False
+        self.handler.create_order_at_market(lots[0].get_actual_vol(), "Sell", symbol)
+        return self.handler.get_total_stock_volume_by_symbol(symbol) < held
